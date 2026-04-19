@@ -41,7 +41,12 @@ def save_to_csv(papers, filename="papers.csv"):
 
 if __name__ == "__main__":
     keywords = [
-        "DRPO"
+        "Reinforcement Learning in LLMs",
+        "In-context Reinforcement Learning",
+        "Reinforcement Learning Fine-tuning",
+        "Reinforcement Pre-Training",
+        "RPT",
+        "RL"
     ]
 
     sources = [

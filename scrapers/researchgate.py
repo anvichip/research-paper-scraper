@@ -160,6 +160,14 @@ class ResearchGateScraper(BaseScraper):
                 return None
 
             announced = meta[0].get("label", "")
+
+            year = None
+            year_match = re.search(r"\b(19|20)\d{2}\b", announced)
+            if year_match:
+                year = int(year_match.group())
+            else:
+                return None  # skip if no valid year
+
             if not re.search(self.pub_year_regex, announced):
                 return None
 
@@ -171,7 +179,8 @@ class ResearchGateScraper(BaseScraper):
                 authors=authors,
                 abstract=abstract,
                 source="researchgate",
-                url=url
+                url=url,
+                year=year
             )
 
         except Exception:

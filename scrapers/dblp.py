@@ -35,12 +35,19 @@ def parse_dblp_hit(hit: dict) -> Paper:
         # Abstract (DBLP usually doesn’t provide)
         abstract = ""
 
+        year = info.get("year")
+        if year:
+            year = int(year)
+        else:
+            year = None
+
         return Paper(
             title=title,
             authors=authors,
             abstract=abstract,
             source="dblp",
             url=url,
+            year=year
         )
 
     except Exception as e:
@@ -65,7 +72,7 @@ class DBLPScraper(BaseScraper):
 
     def search(self, query):
         url = "https://dblp.org/search/publ/api"
-        params = {"q": query, "format": "json"}
+        params = {"q": query, "format": "json", "h": 100}
         
         response = self.client.get(url, params=params)
         print(f"[DBLP] API response status: {response.status_code}")

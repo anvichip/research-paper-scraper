@@ -1,12 +1,13 @@
 # models/paper.py
 
 class Paper:
-    def __init__(self, title, authors, abstract, source, url):
+    def __init__(self, title, authors, abstract, source, url, year):
         self.title = title
         self.authors = authors
         self.abstract = abstract
         self.source = source
         self.url = url
+        self.year = year
 
     def to_dict(self):
         return {
@@ -15,4 +16,5 @@ class Paper:
             "abstract": self.abstract,
             "source": self.source,
             "url": self.url,
+            "year": self.year
         }
