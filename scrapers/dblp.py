@@ -1,17 +1,14 @@
-# scrapers/dblp.py
-from utils.http import APIClient
-from scrapers.base import BaseScraper
 from models.paper import Paper
+from scrapers.base import BaseScraper
+from utils.http import APIClient
+from utils.query_builders import build_dblp_queries
 
 
-def parse_dblp_hit(hit: dict) -> Paper:
+def parse_dblp_hit(hit: dict, raw_query: str) -> Paper | None:
     try:
         info = hit.get("info", {})
-
-        # Title
         title = info.get("title", "").strip()
 
-        # Authors (handle multiple formats)
         authors_data = info.get("authors", {}).get("author", [])
         authors = []
 
@@ -21,61 +18,52 @@ def parse_dblp_hit(hit: dict) -> Paper:
                     authors.append(author.get("text", ""))
                 elif isinstance(author, str):
                     authors.append(author)
-
         elif isinstance(authors_data, dict):
             authors.append(authors_data.get("text", ""))
 
-        # URL (prefer DOI / ee if available)
-        url = (
-            info.get("ee")
-            or info.get("url")
-            or ""
-        )
-
-        # Abstract (DBLP usually doesn’t provide)
-        abstract = ""
-
         year = info.get("year")
-        if year:
-            year = int(year)
-        else:
-            year = None
+        year = int(year) if year else None
+
+        doi = info.get("doi")
+        venue = info.get("venue")
+        url = info.get("ee") or info.get("url") or ""
 
         return Paper(
             title=title,
             authors=authors,
-            abstract=abstract,
+            abstract="",
             source="dblp",
             url=url,
-            year=year
+            year=year,
+            doi=doi,
+            venue=venue,
+            raw_query=raw_query,
         )
-
-    except Exception as e:
-        print(f"DBLP parse error: {e}")
+    except Exception as exc:
+        print(f"DBLP parse error: {exc}")
         return None
 
+
 class DBLPScraper(BaseScraper):
+    name = "dblp"
+
     def __init__(self):
         self.client = APIClient()
-    
-    def _parse(self, data):
+
+    def build_queries(self, profile):
+        return build_dblp_queries(profile)
+
+    def search_query(self, query, profile, options=None):
+        url = "https://dblp.org/search/publ/api"
+        params = {"q": query, "format": "json", "h": 50}
+        response = self.client.get(url, params=params)
+
+        hits = response.json().get("result", {}).get("hits", {}).get("hit", [])
         papers = []
 
-        hits = data.get("result", {}).get("hits", {}).get("hit", [])
-
         for hit in hits:
-            paper = parse_dblp_hit(hit)
-            if paper:
+            paper = parse_dblp_hit(hit, raw_query=query)
+            if paper is not None:
                 papers.append(paper)
 
-        return papers
-
-    def search(self, query):
-        url = "https://dblp.org/search/publ/api"
-        params = {"q": query, "format": "json", "h": 100}
-        
-        response = self.client.get(url, params=params)
-        print(f"[DBLP] API response status: {response.status_code}")
-        papers = self._parse(response.json())
-        print(f"[DBLP] parsed {len(papers)} papers for query: {query}")
         return papers
