@@ -5,8 +5,24 @@ from models.search_profile import SearchProfile
 
 QUERY_GROUPS = {
     "general_rl": {
-        "arxiv_rl": ["reinforcement learning"],
-        "arxiv_training": ["fine-tuning", "post-training", "alignment", "instruction tuning"],
+        "arxiv_rl": [
+            "reinforcement learning",
+            "policy optimization",
+            "policy gradient",
+            "offline reinforcement learning",
+            "online reinforcement learning",
+        ],
+        "arxiv_training": [
+            "fine-tuning",
+            "post-training",
+            "alignment",
+            "instruction tuning",
+            "supervised fine-tuning",
+            "preference learning",
+            "reward modeling",
+            "policy learning",
+            "policy optimization",
+        ],
         "dblp": [
             "reinforcement$ learning$ language$ model$ fine-tuning$",
             "reinforcement$ learning$ language$ model$ post-training$",
@@ -18,8 +34,26 @@ QUERY_GROUPS = {
         ],
     },
     "alignment_methods": {
-        "arxiv_rl": ["RLHF", "RLAIF", "DPO", "GRPO", "PPO", "ILQL", "preference optimization"],
-        "arxiv_training": ["alignment", "fine-tuning", "post-training"],
+        "arxiv_rl": [
+            "RLHF", "RLAIF",
+            "reinforcement learning from human feedback",
+            "reinforcement learning from AI feedback",
+            "DPO", "GRPO", "PPO", "ILQL",
+            "IPO", "KTO", "ORPO", "RRHF", "RPO",
+            "preference optimization",
+            "preference learning",
+            "preference modeling",
+            "reward modeling",
+            "policy optimization",
+        ],
+        "arxiv_training": [
+            "alignment", "fine-tuning", "post-training",
+            "instruction fine-tuning",
+            "supervised fine-tuning",
+            "alignment training",
+            "post training optimization",
+            "alignment optimization",
+            ],
         "dblp": [
             "RLHF$ language$ model$",
             "RLAIF$ language$ model$",
@@ -40,14 +74,30 @@ QUERY_GROUPS = {
         ],
     },
     "pretraining": {
-        "arxiv_rl": ["reinforcement pre-training"],
+        "arxiv_training": [
+            "pre-training",
+            "reinforcement pre-training",
+            "continued pretraining",
+            "continual pretraining",
+            "domain adaptive pretraining",
+            "task adaptive pretraining",
+        ],
         "arxiv_training": ["pre-training", "reinforcement pre-training"],
         "dblp": ["reinforcement$ pre-training$ language$ model$"],
         "noisy": ['"reinforcement pre-training" "language model"'],
     },
     "in_context": {
-        "arxiv_rl": ["in-context reinforcement learning"],
-        "arxiv_training": ["in-context reinforcement learning"],
+        "arxiv_rl": [
+            "in-context reinforcement learning",
+            "in-context learning",
+            "few-shot learning",
+            "zero-shot learning",
+        ],
+        "arxiv_training": [
+            "in-context learning",
+            "few-shot learning",
+            "zero-shot learning",
+        ],
         "dblp": ["in-context$ reinforcement$ learning$ language$ model$"],
         "noisy": ['"in-context reinforcement learning" "language model"'],
     },
