@@ -53,6 +53,8 @@ QUERY_GROUPS = {
             "alignment training",
             "post training optimization",
             "alignment optimization",
+            "post training alignment",
+            "policy fine-tuning",
             ],
         "dblp": [
             "RLHF$ language$ model$",
@@ -74,6 +76,10 @@ QUERY_GROUPS = {
         ],
     },
     "pretraining": {
+        "arxiv_rl": [
+        "reinforcement learning",
+        "policy optimization"
+        ],
         "arxiv_training": [
             "pre-training",
             "reinforcement pre-training",
@@ -82,7 +88,7 @@ QUERY_GROUPS = {
             "domain adaptive pretraining",
             "task adaptive pretraining",
         ],
-        "arxiv_training": ["pre-training", "reinforcement pre-training"],
+
         "dblp": ["reinforcement$ pre-training$ language$ model$"],
         "noisy": ['"reinforcement pre-training" "language model"'],
     },
