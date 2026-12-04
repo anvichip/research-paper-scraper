@@ -1,65 +1,102 @@
+import argparse
 import csv
-import json
+from datetime import date, datetime, timezone
+from pathlib import Path
 
-from scrapers.arxiv import ArxivScraper
-from scrapers.dblp import DBLPScraper
-# from scrapers.connected_papers import ConnectedPapersScraper
-from scrapers.researchgate import ResearchGateScraper   
-from scrapers.google_scholar import GoogleScholarScraper
+from models.paper import Paper
 from utils.duplicates import remove_duplicates_by_title
 
-SCRAPERS = {
-    "arxiv": ArxivScraper(),
-    "dblp": DBLPScraper(),
-    # "connected_papers": ConnectedPapersScraper(),
-    "researchgate": ResearchGateScraper(),
-    "google_scholar": GoogleScholarScraper()
+
+SOURCE_MODULES = {
+    "openalex": ("scrapers.openalex", "OpenAlexScraper"),
+    "arxiv": ("scrapers.arxiv", "ArxivScraper"),
+    "dblp": ("scrapers.dblp", "DBLPScraper"),
+    "google_scholar": ("scrapers.google_scholar", "GoogleScholarScraper"),
+    "researchgate": ("scrapers.researchgate", "ResearchGateScraper"),
 }
 
-def run_pipeline(keywords, sources):
+
+def load_scraper(source, **options):
+    from importlib import import_module
+
+    module, class_name = SOURCE_MODULES[source]
+    return getattr(import_module(module), class_name)(**options)
+
+
+def run_pipeline(keywords, sources, *, search_log=None, matches=None, source_options=None):
+    source_options = source_options or {}
+    sources = list(dict.fromkeys(sources))
+    scrapers = {}
     all_papers = []
     for keyword in keywords:
         for source in sources:
-            scraper = SCRAPERS[source]
+            started_at = datetime.now(timezone.utc).isoformat()
+            error = ""
             try:
-                papers = scraper.search(keyword)
-                all_papers.extend(papers)
-            except Exception as e:
-                print(f"Error in {source} for '{keyword}': {e}")
+                options = source_options.get(source, {})
+                if source not in scrapers:
+                    scrapers[source] = load_scraper(source, **options)
+                papers = scrapers[source].search(keyword)
+            except Exception as exc:
+                papers = []
+                error = str(exc) or type(exc).__name__
+                print(f"Error in {source} for {keyword!r}: {error}")
+            all_papers.extend(papers)
+            if matches is not None:
+                matches.extend((paper, keyword) for paper in papers)
+            if search_log is not None:
+                search_log.append({
+                    "started_at_utc": started_at,
+                    "source": source,
+                    "query": keyword,
+                    "retrieved_count": len(papers),
+                    "requested_limit": options.get("limit"),
+                    "publication_cutoff": options.get("cutoff"),
+                    "limit_reached": len(papers) == options.get("limit"),
+                    "error": error,
+                })
     return all_papers
 
-def save_to_csv(papers, filename="papers.csv"):
-    if not papers:
-        return
-    keys = papers[0].to_dict().keys()
-    with open(filename, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=keys)
+
+def save_to_csv(papers, filename="papers.csv", *, matches=None):
+    fields = list(Paper("", [], "", "", "", None).to_dict())
+    rows = (paper.to_dict() for paper in papers)
+    if matches is not None:
+        fields.append("query")
+        rows = (dict(paper.to_dict(), query=query) for paper, query in matches)
+    with open(filename, "w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
-        for paper in papers:
-            writer.writerow(paper.to_dict())
-    print("Saved to papers.csv ✅")
+        writer.writerows(rows)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Collect candidate research papers.")
+    parser.add_argument("--query", action="append", required=True, help="Repeat for multiple queries.")
+    parser.add_argument("--source", action="append", choices=SOURCE_MODULES, help="Repeat for multiple sources.")
+    parser.add_argument("--output-dir", type=Path, default=Path("."))
+    parser.add_argument("--openalex-limit", type=int, default=500)
+    parser.add_argument("--openalex-cutoff", type=date.fromisoformat, metavar="YYYY-MM-DD")
+    args = parser.parse_args()
+    if args.openalex_limit < 1:
+        parser.error("--openalex-limit must be positive")
+
+    search_log = []
+    matches = []
+    papers = run_pipeline(
+        args.query, args.source or ["arxiv", "dblp"], search_log=search_log, matches=matches,
+        source_options={"openalex": {"limit": args.openalex_limit, "cutoff": args.openalex_cutoff}},
+    )
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    raw_path = args.output_dir / "papers.csv"
+    save_to_csv(papers, raw_path, matches=matches)
+    remove_duplicates_by_title(raw_path, args.output_dir / "papers_dedup.csv")
+    with (args.output_dir / "search_log.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=search_log[0].keys())
+        writer.writeheader()
+        writer.writerows(search_log)
+    return int(any(entry["error"] for entry in search_log))
+
 
 if __name__ == "__main__":
-    keywords = [
-        "Reinforcement Learning in LLMs",
-        "In-context Reinforcement Learning",
-        "Reinforcement Learning Fine-tuning",
-        "Reinforcement Pre-Training",
-        "RPT",
-        "RL"
-    ]
-
-    sources = [
-        "arxiv",
-        "dblp",
-        "google_scholar",
-        "researchgate"
-    ]
-
-    papers = run_pipeline(keywords, sources)
-    print(f"Collected {len(papers)} papers")
-
-    save_to_csv(papers, "papers.csv")
-    remove_duplicates_by_title("papers.csv", "papers_dedup.csv")
-
-   
+    raise SystemExit(main())
