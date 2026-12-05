@@ -1,0 +1,7 @@
+branch,section,role,title,year,doi,link,relevance,scraped_source
+survey/foundations,§2.3,Milestone,Training Language Models to Follow Instructions with Human Feedback,2022,10.52202/068431-2011,https://doi.org/10.52202/068431-2011,Canonical instruction-following RLHF comparison.,openalex
+survey/foundations,§1.4,Background,A Tutorial on Reinforcement Learning for LLMs: RLHF and Beyond,2026,10.1287/educ.2026.0311,https://doi.org/10.1287/educ.2026.0311,Related-work positioning for RLHF and later methods.,openalex
+survey/foundations,§1.4,Background,Reinforcement Learning Meets Large Language Models: A Survey of Advancements and Applications Across the LLM Lifecycle,2025,10.48550/arxiv.2509.16679,https://arxiv.org/abs/2509.16679,Compare its lifecycle organization with the four empirical questions.,openalex;arxiv
+survey/foundations,§2.3,Milestone,RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback,2024,10.48550/arxiv.2309.00267,https://proceedings.mlr.press/v235/lee24t.html,Direct comparison of AI and human feedback.,openalex
+survey/foundations,§3.3,Methods,A Comedy of Estimators: On KL Regularization in RL Training of LLMs,2025,10.48550/arxiv.2512.21852,https://arxiv.org/abs/2512.21852,Relevant to KL estimator and regularization choices.,openalex
+survey/foundations,§3.4,Methods,VinePPO: Refining Credit Assignment in RL Training of LLMs,2025,10.48550/arxiv.2410.01679,https://proceedings.mlr.press/v267/kazemnejad25a.html,Credit-assignment baseline for reasoning trajectories.,openalex
