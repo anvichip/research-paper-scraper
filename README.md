@@ -105,3 +105,20 @@ and [PRISMA-S](https://doi.org/10.1186/s13643-020-01542-z).
 | [ASReview](https://github.com/asreview/asreview) | Active-learning prioritization for title and abstract screening once the candidate CSV has been collected. |
 
 Provider documentation for this adapter is in the [OpenAlex API reference](https://help.openalex.org/api/llm-quick-reference/).
+
+
+## AI-screened survey shortlists
+
+These lists prioritize papers for human review of verifier design in LLM reinforcement-learning post-training. They are not final inclusions.
+
+| File | Unique papers | Screening pass |
+| --- | ---: | --- |
+| [Combined review queue](shortlists/combined-review.csv) | 261 | Deduplicated union: 111 selected by both, 41 only by Neon, 109 only by Sol |
+| [Gemini Neon shortlist](shortlists/gemini-neon.csv) | 152 | Gemini 4 Neon: 153 recorded picks from a 330-record prescreen, with two aliases merged into one paper |
+| [GPT-6.1 Sol shortlist](shortlists/gpt-6.1-sol-medium.csv) | 220 | GPT-6.1 Sol at medium reasoning: 167 core, 49 supporting, 4 borderline |
+
+Both passes use the same 1,679-row [scraped corpus](papers_dedup.csv) (Git blob `273c60c0b661fbb5f1267f507d27437a0078fbf4`). Paper IDs are based on original CSV row order, excluding the header. The combined queue matches records by deduplicated source identity, including title and available DOI or arXiv identifiers. The model-specific source IDs are retained so that aliases can be traced.
+
+Neon’s response was incomplete; only its recorded picks are included. Sol assessed 455 of 1,679 source rows on December 10, 2026, leaving 1,224 unassessed. Screening used paper metadata and abstracts, not full-text verification. Because coverage differs, a blank tier means a paper was not on that model’s exported shortlist, not that the model rejected it. Overlap is not an agreement or accuracy estimate.
+
+Start with the combined queue. Review **core** papers for direct evidence, **supporting** papers for methods or baselines, and **borderline** papers for unresolved eligibility. Verify the full text and publication status before recording a decision in `human_decision` and an explanation in `human_notes`.
