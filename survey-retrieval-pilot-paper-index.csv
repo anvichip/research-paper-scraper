@@ -1,0 +1,497 @@
+arxiv_id,title,primary_url,first_public_date,run,query_row
+2208.04415,Deep Learning Driven Natural Languages Text to SQL Query Conversion: A Survey,https://arxiv.org/abs/2208.04415,2022-08-08,pilot-five-families,1
+2503.23157,Reasoning-SQL: Reinforcement Learning with SQL Tailored Partial Rewards for Reasoning-Enhanced Text-to-SQL,https://arxiv.org/abs/2503.23157,2025-03-29,pilot-five-families,1
+2505.00016,Sparks of Tabular Reasoning via Text2SQL Reinforcement Learning,https://arxiv.org/abs/2505.00016,2025-04-23,pilot-five-families,1
+2505.04671,Reward-SQL: Boosting Text-to-SQL via Stepwise Execution-Aware Reasoning and Process-Supervised Rewards,https://arxiv.org/abs/2505.04671,2025-05-07,pilot-five-families,1
+2505.12380,Graph-Reward-SQL: Execution-Free Reinforcement Learning for Text-to-SQL via Graph Matching and Stepwise Reward,https://arxiv.org/abs/2505.12380,2025-05-18,pilot-five-families,1
+2505.12768,ReEx-SQL: Reasoning with Execution-Aware Reinforcement Learning for Text-to-SQL,https://arxiv.org/abs/2505.12768,2025-05-19,pilot-five-families,1
+2505.13271,CSC-SQL: Corrective Self-Consistency in Text-to-SQL via Reinforcement Learning,https://arxiv.org/abs/2505.13271,2025-05-19,pilot-five-families,1
+2505.20315,"Arctic-Text2SQL-R1: Simple Rewards, Strong Reasoning in Text-to-SQL",https://arxiv.org/abs/2505.20315,2025-05-22,pilot-five-families,1
+2506.01710,Reasoning-Table: Exploring Reinforcement Learning for Table Reasoning,https://arxiv.org/abs/2506.01710,2025-06-02,pilot-five-families,1
+2506.06093,Reinforcing Code Generation: Improving Text-to-SQL with Execution-Based Learning,https://arxiv.org/abs/2506.06093,2025-06-06,pilot-five-families,1
+2506.11986,Schema-R1: A reasoning training approach for schema linking in Text-to-SQL Task,https://arxiv.org/abs/2506.11986,2025-06-13,pilot-five-families,1
+2506.21575,STRuCT-LLM: Unifying Tabular and Graph Reasoning with Reinforcement Learning for Semantic Parsing,https://arxiv.org/abs/2506.21575,2025-06-15,pilot-five-families,1
+2507.06013,CogniSQL-R1-Zero: Lightweight Reinforced Reasoning for Efficient SQL Generation,https://arxiv.org/abs/2507.06013,2025-07-08,pilot-five-families,1
+2507.22478,SLM-SQL: An Exploration of Small Language Models for Text-to-SQL,https://arxiv.org/abs/2507.22478,2025-07-30,pilot-five-families,1
+2508.03680,Agent Lightning: Train ANY AI Agents with Reinforcement Learning,https://arxiv.org/abs/2508.03680,2025-08-05,pilot-five-families,1
+2509.01308,GradeSQL: Test-Time Inference with Outcome Reward Models for Text-to-SQL Generation from Large Language Models,https://arxiv.org/abs/2509.01308,2025-09-01,pilot-five-families,1
+2509.07159,PaVeRL-SQL: Text-to-SQL via Partial-Match Rewards and Verbal Reinforcement Learning,https://arxiv.org/abs/2509.07159,2025-09-08,pilot-five-families,1
+2510.05921,Prompt reinforcing for long-term planning of large language models,https://arxiv.org/abs/2510.05921,2025-10-07,pilot-five-families,1
+2510.08896,HES-SQL: Hybrid Reasoning for Efficient Text-to-SQL with Structural Skeleton Guidance,https://arxiv.org/abs/2510.08896,2025-10-10,pilot-five-families,1
+2510.13827,Bridging the Semantic Gap: Contrastive Rewards for Multilingual Text-to-SQL with GRPO,https://arxiv.org/abs/2510.13827,2025-10-10,pilot-five-families,1
+2510.15560,JudgeSQL: Reasoning over SQL Candidates with Weighted Consensus Tournament,https://arxiv.org/abs/2510.15560,2025-10-17,pilot-five-families,1
+2510.25510,MTIR-SQL: Multi-turn Tool-Integrated Reasoning Reinforcement Learning for Text-to-SQL,https://arxiv.org/abs/2510.25510,2025-10-29,pilot-five-families,1
+2511.01008,MARS-SQL: A multi-agent reinforcement learning framework for Text-to-SQL,https://arxiv.org/abs/2511.01008,2025-11-02,pilot-five-families,1
+2511.22258,Beyond Query-Level Comparison: Fine-Grained Reinforcement Learning for Text-to-SQL with Automated Interpretable Critiques,https://arxiv.org/abs/2511.22258,2025-11-27,pilot-five-families,1
+2512.23366,AGRO-SQL: Agentic Group-Relative Optimization with High-Fidelity Data Synthesis,https://arxiv.org/abs/2512.23366,2025-12-29,pilot-five-families,1
+2601.05451,RingSQL: Schema-Independent Synthetic Data Generation for Text-to-SQL Reinforcement Learning,https://arxiv.org/abs/2601.05451,2026-01-09,pilot-five-families,1
+2601.17699,SQL-Trail: Multi-Turn Reinforcement Learning with Interleaved Feedback for Text-to-SQL,https://arxiv.org/abs/2601.17699,2026-01-25,pilot-five-families,1
+2602.15564,Beyond Static Pipelines: Learning Dynamic Workflows for Text-to-SQL,https://arxiv.org/abs/2602.15564,2026-02-17,pilot-five-families,1
+2603.16157,DyJR: Preserving Diversity in Reinforcement Learning with Verifiable Rewards via Dynamic Jensen-Shannon Replay,https://arxiv.org/abs/2603.16157,2026-03-17,pilot-five-families,1
+2603.16161,SQL-ASTRA: Alleviating Sparse Feedback in Agentic SQL via Column-Set Matching and Trajectory Aggregation,https://arxiv.org/abs/2603.16161,2026-03-17,pilot-five-families,1
+2603.16448,TRUST-SQL: Tool-Integrated Multi-Turn Reinforcement Learning for Text-to-SQL over Unknown Schemas,https://arxiv.org/abs/2603.16448,2026-03-17,pilot-five-families,1
+2603.18620,Learning to Self-Evolve,https://arxiv.org/abs/2603.18620,2026-03-19,pilot-five-families,1
+2603.20004,"Human-Level Text-to-SQL via Reinforcement Learning on Verified Data, Without Pipeline Engineering",https://arxiv.org/abs/2603.20004,2026-03-20,pilot-five-families,1
+2606.23693,EXPO-SQL: Execution-based Clause-level Policy Optimization for Text-to-SQL,https://arxiv.org/abs/2606.23693,2026-04-29,pilot-five-families,1
+2605.03465,FINER-SQL: Boosting Small Language Models for Text-to-SQL,https://arxiv.org/abs/2605.03465,2026-05-05,pilot-five-families,1
+2605.04719,Every Step Counts: Step-Level Credit Assignment for Tool-Integrated Text-to-SQL,https://arxiv.org/abs/2605.04719,2026-05-06,pilot-five-families,1
+2606.00547,Learning to Retrieve: Dual-Level Long-Term Memory for Text-to-SQL Agents,https://arxiv.org/abs/2606.00547,2026-05-30,pilot-five-families,1
+2606.05906,ACE-SQL: Adaptive Co-Optimization via Empirical Credit Assignment for Text-to-SQL,https://arxiv.org/abs/2606.05906,2026-06-04,pilot-five-families,1
+2606.06825,Progress-SQL: Improving Reinforcement Learning for Text-to-SQL via Progressive Rewards,https://arxiv.org/abs/2606.06825,2026-06-05,pilot-five-families,1
+2606.23537,SQLConductor: Search-to-Policy Learning for Step-wise Text-to-SQL Orchestration,https://arxiv.org/abs/2606.23537,2026-06-22,pilot-five-families,1
+2607.14506,Non-vacuous Generalization Bounds for Reinforcement Learning with Verifiable Rewards,https://arxiv.org/abs/2607.14506,2026-07-16,pilot-five-families,1
+2608.00485,SERL-SQL: Selective Hindsight Distillation for Text-to-SQL Reinforcement Agentic Learning,https://arxiv.org/abs/2608.00485,2026-08-01,pilot-five-families,1
+2609.20842,COAL-SQL: Coverage-Guided Augmentation and Failure-Driven Learning for Text-to-SQL Post-Training,https://arxiv.org/abs/2609.20842,2026-08-04,pilot-five-families,1
+2608.27796,ReToolSQL: Agentic Reinforcement Learning for Robust Text-to-SQL,https://arxiv.org/abs/2608.27796,2026-08-28,pilot-five-families,1
+2609.18135,DualSQL: Text-to-SQL with Multi-Agent Reinforcement Learning,https://arxiv.org/abs/2609.18135,2026-09-16,pilot-five-families,1
+2609.36789,GitHarness: Git Init Your Harness Working Memory for Perpetual User Requirements,https://arxiv.org/abs/2609.36789,2026-09-29,pilot-five-families,1
+2610.10740,"Conversational Task Disambiguation over Tabular Data: Leakage-Aware Formulation, Benchmark Suite, and Training",https://arxiv.org/abs/2610.10740,2026-10-07,pilot-five-families,1
+2610.12274,HarnessSQL: Harness-Native Training for SQL Agents in Realistic Database Environments,https://arxiv.org/abs/2610.12274,2026-10-08,pilot-five-families,1
+2610.22290,EliteReplay: Preserving Diverse Solutions in RL Post-Training via Quality-Diversity Search,https://arxiv.org/abs/2610.22290,2026-10-15,pilot-five-families,1
+2610.24248,Probing Ambiguity: Adversarial Intent Resolution for Robust Text-to-SQL,https://arxiv.org/abs/2610.24248,2026-10-16,pilot-five-families,1
+2610.24899,HybridResearcher: Bridging the Structured-Unstructured Boundary for Deep Research Agents,https://arxiv.org/abs/2610.24899,2026-10-17,pilot-five-families,1
+2611.00171,Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies,https://arxiv.org/abs/2611.00171,2026-10-30,pilot-five-families,1
+2611.03298,"SQLoom: Set-Contrastive Learning of Syntactic, Semantic, and Logical Dependencies for Text-to-SQL",https://arxiv.org/abs/2611.03298,2026-11-02,pilot-five-families,1
+2611.29930,Reward Blindness: A Theoretical Framework for Diagnosing Reinforcement Learning Reward Limitations in Text-to-SQL,https://arxiv.org/abs/2611.29930,2026-11-23,pilot-five-families,1
+2611.34363,Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL,https://arxiv.org/abs/2611.34363,2026-11-25,pilot-five-families,1
+2004.06997,Prolog Technology Reinforcement Learning Prover,https://arxiv.org/abs/2004.06997,2020-04-15,pilot-five-families,2
+2102.05547,Learning Equational Theorem Proving,https://arxiv.org/abs/2102.05547,2021-02-10,pilot-five-families,2
+2102.09756,TacticZero: Learning to Prove Theorems from Scratch with Deep Reinforcement Learning,https://arxiv.org/abs/2102.09756,2021-02-19,pilot-five-families,2
+2105.14706,The Role of Entropy in Guiding a Connection Prover,https://arxiv.org/abs/2105.14706,2021-05-31,pilot-five-families,2
+2106.03906,Learning to Guide a Saturation-Based Theorem Prover,https://arxiv.org/abs/2106.03906,2021-06-07,pilot-five-families,2
+2204.02737,Adversarial Learning to Reason in an Arbitrary Logic,https://arxiv.org/abs/2204.02737,2022-04-06,pilot-five-families,2
+2207.06679,Learning to Prove Trigonometric Identities,https://arxiv.org/abs/2207.06679,2022-07-14,pilot-five-families,2
+2210.00991,Policy Gradient for Reinforcement Learning with General Utilities,https://arxiv.org/abs/2210.00991,2022-10-03,pilot-five-families,2
+2211.15864,Peano: Learning Formal Mathematical Reasoning,https://arxiv.org/abs/2211.15864,2022-11-29,pilot-five-families,2
+2301.10869,A Deep Neural Network Algorithm for Linear-Quadratic Portfolio Optimization with MGARCH and Small Transaction Costs,https://arxiv.org/abs/2301.10869,2023-01-25,pilot-five-families,2
+2305.08676,An Ensemble Approach for Automated Theorem Proving Based on Efficient Name Invariant Graph Neural Representations,https://arxiv.org/abs/2305.08676,2023-05-15,pilot-five-families,2
+2305.16366,Decomposing the Enigma: Subgoal-based Demonstration Learning for Formal Theorem Proving,https://arxiv.org/abs/2305.16366,2023-05-25,pilot-five-families,2
+2405.14333,DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data,https://arxiv.org/abs/2405.14333,2024-05-23,pilot-five-families,2
+2408.08152,DeepSeek-Prover-V1.5: Harnessing Proof Assistant Feedback for Reinforcement Learning and Monte-Carlo Tree Search,https://arxiv.org/abs/2408.08152,2024-08-15,pilot-five-families,2
+2410.13224,Proof Flow: Preliminary Study on Generative Flow Network Language Model Tuning for Formal Reasoning,https://arxiv.org/abs/2410.13224,2024-10-17,pilot-five-families,2
+2502.00212,STP: Self-play LLM Theorem Provers with Iterative Conjecturing and Proving,https://arxiv.org/abs/2502.00212,2025-01-31,pilot-five-families,2
+2502.17840,A Combinatorial Identities Benchmark for Theorem Proving via Automated Theorem Generation,https://arxiv.org/abs/2502.17840,2025-02-25,pilot-five-families,2
+2503.07792,Efficient Neural Clause-Selection Reinforcement,https://arxiv.org/abs/2503.07792,2025-03-10,pilot-five-families,2
+2503.09730,Local Look-Ahead Guidance via Verifier-in-the-Loop for Automated Theorem Proving,https://arxiv.org/abs/2503.09730,2025-03-12,pilot-five-families,2
+2504.06122,Leanabell-Prover: Posttraining Scaling in Formal Reasoning,https://arxiv.org/abs/2504.06122,2025-04-08,pilot-five-families,2
+2504.11354,Kimina-Prover Preview: Towards Large Formal Reasoning Models with Reinforcement Learning,https://arxiv.org/abs/2504.11354,2025-04-15,pilot-five-families,2
+2504.21230,Kimina Lean Server: A High-Performance Lean Server for Large-Scale Verification,https://arxiv.org/abs/2504.21230,2025-04-29,pilot-five-families,2
+2504.21801,DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition,https://arxiv.org/abs/2504.21801,2025-04-30,pilot-five-families,2
+2505.23754,DeepTheorem: Advancing LLM Reasoning for Theorem Proving Through Natural Language and Reinforcement Learning,https://arxiv.org/abs/2505.23754,2025-05-29,pilot-five-families,2
+2505.24230,ProofNet++: A Neuro-Symbolic System for Formal Proof Verification with Self-Correction,https://arxiv.org/abs/2505.24230,2025-05-30,pilot-five-families,2
+2506.02355,Rewarding the Unlikely: Lifting GRPO Beyond Distribution Sharpening,https://arxiv.org/abs/2506.02355,2025-06-03,pilot-five-families,2
+2506.07047,Mathesis: Towards Formal Theorem Proving from Natural Languages,https://arxiv.org/abs/2506.07047,2025-06-08,pilot-five-families,2
+2506.11487,Reviving DSP for Advanced Theorem Proving in the Era of Reasoning Models,https://arxiv.org/abs/2506.11487,2025-06-13,pilot-five-families,2
+2506.22005,LeanConjecturer: Automatic Generation of Mathematical Conjectures for Theorem Proving,https://arxiv.org/abs/2506.22005,2025-06-27,pilot-five-families,2
+2507.06181,CriticLean: Critic-Guided Reinforcement Learning for Mathematical Formalization,https://arxiv.org/abs/2507.06181,2025-07-08,pilot-five-families,2
+2507.08649,Leanabell-Prover-V2: Verifier-integrated Reasoning for Formal Theorem Proving via Reinforcement Learning,https://arxiv.org/abs/2507.08649,2025-07-11,pilot-five-families,2
+2507.20199,StepFun-Prover Preview: Let's Think and Verify Step by Step,https://arxiv.org/abs/2507.20199,2025-07-27,pilot-five-families,2
+2507.23726,Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving,https://arxiv.org/abs/2507.23726,2025-07-31,pilot-five-families,2
+2508.03613,Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction,https://arxiv.org/abs/2508.03613,2025-08-05,pilot-five-families,2
+2508.18914,FormaRL: Enhancing Autoformalization with no Labeled Data,https://arxiv.org/abs/2508.18914,2025-08-26,pilot-five-families,2
+2509.06493,Scaling up Multi-Turn Off-Policy RL and Multi-Agent Tree Search for LLM Step-Provers,https://arxiv.org/abs/2509.06493,2025-09-08,pilot-five-families,2
+2509.12603,EconProver: Towards More Economical Test-Time Scaling for Automated Theorem Proving,https://arxiv.org/abs/2509.12603,2025-09-16,pilot-five-families,2
+2510.11769,GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving,https://arxiv.org/abs/2510.11769,2025-10-13,pilot-five-families,2
+2510.15700,ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations,https://arxiv.org/abs/2510.15700,2025-10-17,pilot-five-families,2
+2511.14778,Learning Interestingness in Automated Mathematical Theory Formation,https://arxiv.org/abs/2511.14778,2025-11-05,pilot-five-families,2
+2511.17473,Masked-and-Reordered Self-Supervision for Reinforcement Learning from Verifiable Rewards,https://arxiv.org/abs/2511.17473,2025-11-21,pilot-five-families,2
+2511.22570,DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning,https://arxiv.org/abs/2511.22570,2025-11-27,pilot-five-families,2
+2512.01775,How Does RL Post-training Induce Skill Composition? A Case Study on Countdown,https://arxiv.org/abs/2512.01775,2025-12-01,pilot-five-families,2
+2512.05962,"Whatever Remains Must Be True: Filtering Drives Reasoning in LLMs, Shaping Diversity",https://arxiv.org/abs/2512.05962,2025-12-05,pilot-five-families,2
+2512.17260,Seed-Prover 1.5: Mastering Undergraduate-Level Theorem Proving via Learning from Experience,https://arxiv.org/abs/2512.17260,2025-12-19,pilot-five-families,2
+2601.06795,GDEPO: Group Dual-dynamic and Equal-right Advantage Policy Optimization for Sample-Efficient Reinforcement Learning,https://arxiv.org/abs/2601.06795,2026-01-11,pilot-five-families,2
+2601.15737,PhysProver: Advancing Automatic Theorem Proving for Physics,https://arxiv.org/abs/2601.15737,2026-01-22,pilot-five-families,2
+2602.22631,TorchLean: Formalizing Neural Networks in Lean,https://arxiv.org/abs/2602.22631,2026-02-26,pilot-five-families,2
+2603.20333,Bounded Coupled AI Learning Dynamics in Tri-Hierarchical Drone Swarms,https://arxiv.org/abs/2603.20333,2026-03-20,pilot-five-families,2
+2603.21065,LongCat-Flash-Prover: Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning,https://arxiv.org/abs/2603.21065,2026-03-22,pilot-five-families,2
+2605.10141,FormalRewardBench: A Benchmark for Formal Theorem Proving Reward Models,https://arxiv.org/abs/2605.10141,2026-05-11,pilot-five-families,2
+2605.12131,Rollout Cards: A Reproducibility Standard for Agent Research,https://arxiv.org/abs/2605.12131,2026-05-12,pilot-five-families,2
+2605.30861,Distilling LLM Feedback for Lean Theorem Proving,https://arxiv.org/abs/2605.30861,2026-05-29,pilot-five-families,2
+2605.30914,Automating Formal Verification with Reinforcement Learning and Recursive Inference,https://arxiv.org/abs/2605.30914,2026-05-29,pilot-five-families,2
+2606.20068,Process-Verified Reinforcement Learning for Theorem Proving via Lean,https://arxiv.org/abs/2606.20068,2026-06-18,pilot-five-families,2
+2606.26442,AXLE: A Cloud Infrastructure for Lean 4 Theorem Proving Utilities,https://arxiv.org/abs/2606.26442,2026-06-24,pilot-five-families,2
+2607.17823,Theoretical Foundations of $\max$@$k$ Reinforcement Learning,https://arxiv.org/abs/2607.17823,2026-07-20,pilot-five-families,2
+2610.02525,Learning What to Investigate Next: Meta-Reasoning for Long-Horizon Research Agents,https://arxiv.org/abs/2610.02525,2026-10-01,pilot-five-families,2
+2610.05367,AIProver: Agentic Auto-Formalization of Mathematical Research via Certificate-Driven Evolving Harness,https://arxiv.org/abs/2610.05367,2026-10-04,pilot-five-families,2
+2610.38174,Scaling Lean Theorem Proving for Real-World Code Verification,https://arxiv.org/abs/2610.38174,2026-10-28,pilot-five-families,2
+2203.05132,Compilable Neural Code Generation with Compiler Feedback,https://arxiv.org/abs/2203.05132,2022-03-10,pilot-five-families,3
+2303.05061,A Syntax-Guided Multi-Task Learning Approach for Turducken-Style Code Generation,https://arxiv.org/abs/2303.05061,2023-03-09,pilot-five-families,3
+2307.04349,RLTF: Reinforcement Learning from Unit Test Feedback,https://arxiv.org/abs/2307.04349,2023-07-10,pilot-five-families,3
+2402.01391,StepCoder: Improve Code Generation with Reinforcement Learning from Compiler Feedback,https://arxiv.org/abs/2402.01391,2024-02-02,pilot-five-families,3
+2403.14714,Compiler generated feedback for Large Language Models,https://arxiv.org/abs/2403.14714,2024-03-18,pilot-five-families,3
+2403.16792,Iterative Refinement of Project-Level Code Context for Precise Code Generation with Compiler Feedback,https://arxiv.org/abs/2403.16792,2024-03-25,pilot-five-families,3
+2405.17057,ReflectionCoder: Learning from Reflection Sequence for Enhanced One-off Code Generation,https://arxiv.org/abs/2405.17057,2024-05-27,pilot-five-families,3
+2407.06153,What's Wrong with Your Code Generated by Large Language Models? An Extensive Study,https://arxiv.org/abs/2407.06153,2024-07-08,pilot-five-families,3
+2407.16237,OriGen:Enhancing RTL Code Generation with Code-to-Code Augmentation and Self-Reflection,https://arxiv.org/abs/2407.16237,2024-07-23,pilot-five-families,3
+2410.17621,Process Supervision-Guided Policy Optimization for Code Generation,https://arxiv.org/abs/2410.17621,2024-10-23,pilot-five-families,3
+2410.19084,GCoder: Improving Large Language Model for Generalized Graph Problem Solving,https://arxiv.org/abs/2410.19084,2024-10-24,pilot-five-families,3
+2410.22159,Training LLMs for Generating IEC 61131-3 Structured Text with Online Feedback,https://arxiv.org/abs/2410.22159,2024-10-29,pilot-five-families,3
+2502.19852,ConvCodeWorld: Benchmarking Conversational Code Generation in Reproducible Feedback Environments,https://arxiv.org/abs/2502.19852,2025-02-27,pilot-five-families,3
+2504.06939,FeedbackEval: A Benchmark for Evaluating Large Language Models in Feedback-Driven Code Repair Tasks,https://arxiv.org/abs/2504.06939,2025-04-09,pilot-five-families,3
+2506.11003,EmbedAgent: Benchmarking Large Language Models in Embedded System Development,https://arxiv.org/abs/2506.11003,2025-04-19,pilot-five-families,3
+2506.22742,RAILS: Retrieval-Augmented Intelligence for Learning Software Development,https://arxiv.org/abs/2506.22742,2025-06-28,pilot-five-families,3
+2507.14403,NPUEval: Optimizing NPU Kernels with LLMs and Open Source Compilers,https://arxiv.org/abs/2507.14403,2025-07-18,pilot-five-families,3
+2507.19275,Mut4All: Fuzzing Compilers via LLM-Synthesized Mutators Learned from Bug Reports,https://arxiv.org/abs/2507.19275,2025-07-25,pilot-five-families,3
+2507.22080,CodeEvo: Interaction-Driven Synthesis of Code-centric Data through Hybrid and Iterative Feedback,https://arxiv.org/abs/2507.22080,2025-07-25,pilot-five-families,3
+2510.18923,A Survey on Feedback Types in Automated Programming Assessment Systems,https://arxiv.org/abs/2510.18923,2025-10-21,pilot-five-families,3
+2511.00592,Agentic Auto-Scheduling: An Experimental Study of LLM-Guided Loop Optimization,https://arxiv.org/abs/2511.00592,2025-11-01,pilot-five-families,3
+2512.00997,IndiMathBench: Autoformalizing Mathematical Reasoning Problems with a Human Touch,https://arxiv.org/abs/2512.00997,2025-11-30,pilot-five-families,3
+2601.14598,HELIOS: Hierarchical Graph Abstraction for Structure-Aware LLM Decompilation,https://arxiv.org/abs/2601.14598,2026-01-21,pilot-five-families,3
+2601.15188,Benchmarking Large Language Models for ABAP Code Generation: An Empirical Study on Iterative Improvement by Compiler Feedback,https://arxiv.org/abs/2601.15188,2026-01-21,pilot-five-families,3
+2601.17670,Grammar-Aware Literate Generative Mathematical Programming with Compiler-in-the-Loop,https://arxiv.org/abs/2601.17670,2026-01-25,pilot-five-families,3
+2602.02990,Learning to Repair Lean Proofs from Compiler Feedback,https://arxiv.org/abs/2602.02990,2026-02-03,pilot-five-families,3
+2603.14054,LegacyTranslate: LLM-based Multi-Agent Method for Legacy Code Translation,https://arxiv.org/abs/2603.14054,2026-03-14,pilot-five-families,3
+2604.03978,COBOLAssist: Analyzing and Fixing Compilation Errors for LLM-Powered COBOL Code Generation,https://arxiv.org/abs/2604.03978,2026-04-05,pilot-five-families,3
+2604.14437,LLMs taking shortcuts in test generation: A study with SAP HANA and LevelDB,https://arxiv.org/abs/2604.14437,2026-04-15,pilot-five-families,3
+2605.02944,Exploring Pass-Rate Reward in Reinforcement Learning for Code Generation,https://arxiv.org/abs/2605.02944,2026-05-01,pilot-five-families,3
+2605.07403,Boosting Automatic Java-to-Cangjie Translation with Multi-Stage LLM Training and Error Repair,https://arxiv.org/abs/2605.07403,2026-05-08,pilot-five-families,3
+2605.15238,Trellis: Bringing Compiler-Guided Repair into Agentic Code Generation,https://arxiv.org/abs/2605.15238,2026-05-14,pilot-five-families,3
+2605.19102,Prompt Optimization for LLM Code Generation via Reinforcement Learning,https://arxiv.org/abs/2605.19102,2026-05-18,pilot-five-families,3
+2606.04883,Optimizing the Cost-Quality Tradeoff of Agentic Theorem Provers in Lean,https://arxiv.org/abs/2606.04883,2026-06-03,pilot-five-families,3
+2606.12387,TAHOE: Text-to-SQL with Automated Hint Optimization from Experience,https://arxiv.org/abs/2606.12387,2026-06-10,pilot-five-families,3
+2606.23759,VeriPilot: An LLM-Powered Verilog Debugging Framework,https://arxiv.org/abs/2606.23759,2026-06-22,pilot-five-families,3
+2607.21677,Enhancing SLMs for Sustainable Code Optimization in Radio-Astronomy,https://arxiv.org/abs/2607.21677,2026-07-23,pilot-five-families,3
+2607.23089,Compiler-Grounded Hierarchical Diagnosis for LLM-Based Triton Kernel Optimization,https://arxiv.org/abs/2607.23089,2026-07-25,pilot-five-families,3
+2609.04523,MaxKernel: Agentic Kernel Generation for TPUs,https://arxiv.org/abs/2609.04523,2026-09-03,pilot-five-families,3
+2609.26749,Metrics Failure in LLM-Based Code Vulnerability Repair: An Empirical Study and a Change-Aware Screen,https://arxiv.org/abs/2609.26749,2026-09-22,pilot-five-families,3
+2610.35926,What Has Actually Been Proved? Auditable Paper-to-Lean Alignment with LeanTrail,https://arxiv.org/abs/2610.35926,2026-10-14,pilot-five-families,3
+2610.21881,Learning Lean Feedback for Efficient Proof-Candidate Evaluation on GPUs,https://arxiv.org/abs/2610.21881,2026-10-15,pilot-five-families,3
+2610.28675,Compilation Is Not Correctness: Scan-by-Scan Evaluation of LLM-Generated PLC Programs,https://arxiv.org/abs/2610.28675,2026-10-19,pilot-five-families,3
+2611.11721,Decalage: Uncovering the Gap Between Model-Generated Reasoning and Actual Code Implementation in Small Language Models,https://arxiv.org/abs/2611.11721,2026-11-09,pilot-five-families,3
+2611.23905,Inference-Time Scaling in Agentic Hardware Verification Workflows: A Multi-Strategy Characterization Across Protocol Complexity,https://arxiv.org/abs/2611.23905,2026-11-18,pilot-five-families,3
+2611.40353,SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction,https://arxiv.org/abs/2611.40353,2026-11-30,pilot-five-families,3
+2510.00915,Reinforcement Learning with Verifiable yet Noisy Rewards under Imperfect Verifiers,https://arxiv.org/abs/2510.00915,2025-10-01,pilot-five-families,4
+2604.07666,An Imperfect Verifier is Good Enough: Learning with Noisy Rewards,https://arxiv.org/abs/2604.07666,2026-04-09,pilot-five-families,4
+2604.15149,LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking,https://arxiv.org/abs/2604.15149,2026-04-16,pilot-five-families,4
+2608.25637,AutoVerifier: Residual-Guided Non-Parametric Optimization for Reference-Based Answer Verification,https://arxiv.org/abs/2608.25637,2026-08-26,pilot-five-families,4
+2609.00892,CARE: Contrastive Anchor-based Rubric Evolution for Large Language Model Post-Training,https://arxiv.org/abs/2609.00892,2026-09-01,pilot-five-families,4
+2609.06386,Are Verifier Errors Independent Within a GRPO Group? Evidence from Qwen2.5 Rollouts,https://arxiv.org/abs/2609.06386,2026-09-06,pilot-five-families,4
+2609.35677,"Verifier Errors in RLVR: Reward Hacking, Limits of Feedback, and Selective Control",https://arxiv.org/abs/2609.35677,2026-09-28,pilot-five-families,4
+2610.17824,Checking the Checkers: A Synthesis of Verifier Noise and Robustness in RLVR,https://arxiv.org/abs/2610.17824,2026-10-13,pilot-five-families,4
+2610.37471,PerceptRL: Making Visual Perception Rewardable in MLLMs from Answers to Interactions,https://arxiv.org/abs/2610.37471,2026-10-27,pilot-five-families,4
+2611.13218,Wrong the Same Way: Cross-Prompt Sharing Both Suppresses and Amplifies Reward Hacking in RLVR,https://arxiv.org/abs/2611.13218,2026-11-09,pilot-five-families,4
+2505.16517,ManipLVM-R1: Reinforcement Learning for Reasoning in Embodied Manipulation with Large Vision-Language Models,https://arxiv.org/abs/2505.16517,2025-05-22,pilot-five-families,5
+2506.01413,Incentivizing Reasoning for Advanced Instruction-Following of Large Language Models,https://arxiv.org/abs/2506.01413,2025-06-02,pilot-five-families,5
+2506.09942,VerIF: Verification Engineering for Reinforcement Learning in Instruction Following,https://arxiv.org/abs/2506.09942,2025-06-11,pilot-five-families,5
+2506.17080,Tower+: Bridging Generality and Translation Specialization in Multilingual LLMs,https://arxiv.org/abs/2506.17080,2025-06-20,pilot-five-families,5
+2506.21495,Bridging Offline and Online Reinforcement Learning for LLMs,https://arxiv.org/abs/2506.21495,2025-06-26,pilot-five-families,5
+2507.02833,Generalizing Verifiable Instruction Following,https://arxiv.org/abs/2507.02833,2025-07-03,pilot-five-families,5
+2507.17728,Megrez2 Technical Report,https://arxiv.org/abs/2507.17728,2025-07-23,pilot-five-families,5
+2508.04632,IFDECORATOR: Wrapping Instruction Following Reinforcement Learning with Verifiable Rewards,https://arxiv.org/abs/2508.04632,2025-08-06,pilot-five-families,5
+2509.00971,CoreThink: A Symbolic Reasoning Layer to reason over Long Horizon Tasks with LLMs,https://arxiv.org/abs/2509.00971,2025-08-31,pilot-five-families,5
+2510.16476,NP-Engine: Empowering Optimization Reasoning in Large Language Models with Verifiable Synthetic NP Problems,https://arxiv.org/abs/2510.16476,2025-10-18,pilot-five-families,5
+2510.18731,Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards,https://arxiv.org/abs/2510.18731,2025-10-21,pilot-five-families,5
+2512.18730,A Theoretical Lens for RL-Tuned Language Models via Energy-Based Models,https://arxiv.org/abs/2512.18730,2025-12-21,pilot-five-families,5
+2601.04954,Precision over Diversity: High-Precision Reward Generalizes to Robust Instruction Following,https://arxiv.org/abs/2601.04954,2026-01-08,pilot-five-families,5
+2601.21051,Llama-3.1-FoundationAI-SecurityLLM-Reasoning-8B Technical Report,https://arxiv.org/abs/2601.21051,2026-01-28,pilot-five-families,5
+2602.03876,GOPO: Policy Optimization using Ranked Rewards,https://arxiv.org/abs/2602.03876,2026-02-01,pilot-five-families,5
+2602.03978,Monitorability as a Free Gift: How RLVR Spontaneously Aligns Reasoning,https://arxiv.org/abs/2602.03978,2026-02-03,pilot-five-families,5
+2602.12566,To Mix or To Merge: Toward Multi-Domain Reinforcement Learning for Large Language Models,https://arxiv.org/abs/2602.12566,2026-02-13,pilot-five-families,5
+2603.01228,Towards Policy-Adaptive Image Guardrail: Benchmark and Method,https://arxiv.org/abs/2603.01228,2026-03-01,pilot-five-families,5
+2603.22267,TiCo: Time-Controllable Spoken Dialogue Model,https://arxiv.org/abs/2603.22267,2026-03-23,pilot-five-families,5
+2604.02007,Apriel-Reasoner: RL Post-Training for General-Purpose and Efficient Reasoning,https://arxiv.org/abs/2604.02007,2026-04-02,pilot-five-families,5
+2606.07520,TinyJudge: Unverifiable Constraint Alignment via Lightweight Specialist Ensembles,https://arxiv.org/abs/2606.07520,2026-04-19,pilot-five-families,5
+2605.08905,Forge: Quality-Aware Reinforcement Learning for NP-Hard Optimization in LLMs,https://arxiv.org/abs/2605.08905,2026-05-09,pilot-five-families,5
+2605.18822,Hybrid-LoRA: Bridging Full Fine-Tuning and Low-Rank Adaptation for Post-Training,https://arxiv.org/abs/2605.18822,2026-05-12,pilot-five-families,5
+2607.20448,Domyn-Small: A European 10B Reasoning Language Model,https://arxiv.org/abs/2607.20448,2026-05-13,pilot-five-families,5
+2605.28561,Soft-SVeRL: Self-Verified Reinforcement Learning with Soft Rewards,https://arxiv.org/abs/2605.28561,2026-05-27,pilot-five-families,5
+2606.00609,CARE-RL: Capability-Aware Reinforcement Learning for Mitigating Cross-Domain Conflicts,https://arxiv.org/abs/2606.00609,2026-05-30,pilot-five-families,5
+2606.03800,Trading Human Curation for Synthetic Augmentation in RLVR,https://arxiv.org/abs/2606.03800,2026-06-02,pilot-five-families,5
+2606.03968,QUBRIC: Co-Designing Queries and Rubrics for RL Beyond Verifiable Rewards,https://arxiv.org/abs/2606.03968,2026-06-02,pilot-five-families,5
+2606.06058,MDP-GRPO: Stabilized Group Relative Policy Optimization for Multi-Constraint Instruction Following,https://arxiv.org/abs/2606.06058,2026-06-04,pilot-five-families,5
+2607.22649,STAIF: A Stage-wise Optimization for Complex Instruction Following,https://arxiv.org/abs/2607.22649,2026-06-26,pilot-five-families,5
+2606.31648,"Think in English, Answer in Korean: Efficient Adaptation of Multilingual Tool-Using Agents",https://arxiv.org/abs/2606.31648,2026-06-30,pilot-five-families,5
+2607.25063,Similar Models Learn Differently: Final-Window Pretraining Shapes Post-Training Beyond SFT,https://arxiv.org/abs/2607.25063,2026-07-27,pilot-five-families,5
+2608.00220,Verifier-Induced Support Reshaping in On-Policy Optimization,https://arxiv.org/abs/2608.00220,2026-07-31,pilot-five-families,5
+2609.06649,Inducing Emergent Misalignment from Reward Hacks with Iterative DPO,https://arxiv.org/abs/2609.06649,2026-09-06,pilot-five-families,5
+2609.16059,Towards Scalable RLVR: Multimodal Instruction Following Data Synthesis and Distillation,https://arxiv.org/abs/2609.16059,2026-09-13,pilot-five-families,5
+2609.29421,Rufus-Air: An Open LLM Post-Training Recipe,https://arxiv.org/abs/2609.29421,2026-09-24,pilot-five-families,5
+2610.15542,Apertus 1.5: From Open Text Models to Open Multimodal Reasoners,https://arxiv.org/abs/2610.15542,2026-10-11,pilot-five-families,5
+2610.19525,Diagnosing and Correcting Reward Hacking in Verifiable Instruction Following,https://arxiv.org/abs/2610.19525,2026-10-14,pilot-five-families,5
+2610.21439,Each Reward to Its Relevant Tokens: Reward-Specific Token-Level Credit Assignment for Multi-Reward RL,https://arxiv.org/abs/2610.21439,2026-10-15,pilot-five-families,5
+2611.10224,Jais 3: Introducing Arabic-centric Agentic AI,https://arxiv.org/abs/2611.10224,2026-11-06,pilot-five-families,5
+2611.19064,Policy Optimization With Multiple Verifiers via Pareto Rankings,https://arxiv.org/abs/2611.19064,2026-11-14,pilot-five-families,5
+2611.19136,Low-Latency LLM-Based Streaming Multi-Talker ASR with Verifiable Rewards,https://arxiv.org/abs/2611.19136,2026-11-14,pilot-five-families,5
+2309.10202,Stabilizing RLHF through Advantage Model and Selective Rehearsal,https://arxiv.org/abs/2309.10202,2023-09-18,pilot-original-capped,6
+2309.14525,Aligning Large Multimodal Models with Factually Augmented RLHF,https://arxiv.org/abs/2309.14525,2023-09-25,pilot-original-capped,6
+2310.16763,SuperHF: Supervised Iterative Learning from Human Feedback,https://arxiv.org/abs/2310.16763,2023-10-25,pilot-original-capped,6
+2312.07551,Language Model Alignment with Elastic Reset,https://arxiv.org/abs/2312.07551,2023-12-06,pilot-original-capped,6
+2312.09244,Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking,https://arxiv.org/abs/2312.09244,2023-12-14,pilot-original-capped,6
+2401.12187,WARM: On the Benefits of Weight Averaged Reward Models,https://arxiv.org/abs/2401.12187,2024-01-22,pilot-original-capped,6
+2402.00742,Transforming and Combining Rewards for Aligning Large Language Models,https://arxiv.org/abs/2402.00742,2024-02-01,pilot-original-capped,6
+2402.02992,Decoding-time Realignment of Language Models,https://arxiv.org/abs/2402.02992,2024-02-05,pilot-original-capped,6
+2402.07319,ODIN: Disentangled Reward Mitigates Hacking in RLHF,https://arxiv.org/abs/2402.07319,2024-02-11,pilot-original-capped,6
+2402.09345,InfoRM: Mitigating Reward Hacking in RLHF via Information-Theoretic Reward Modeling,https://arxiv.org/abs/2402.09345,2024-02-14,pilot-original-capped,6
+2402.13210,Bayesian Reward Models for LLM Alignment,https://arxiv.org/abs/2402.13210,2024-02-20,pilot-original-capped,6
+2403.17297,InternLM2 Technical Report,https://arxiv.org/abs/2403.17297,2024-03-26,pilot-original-capped,6
+2404.01054,Regularized Best-of-N Sampling with Minimum Bayes Risk Objective for Language Model Alignment,https://arxiv.org/abs/2404.01054,2024-04-01,pilot-original-capped,6
+2406.02900,Scaling Laws for Reward Model Overoptimization in Direct Alignment Algorithms,https://arxiv.org/abs/2406.02900,2024-06-05,pilot-original-capped,6
+2406.11875,ChatPCG: Large Language Model-Driven Reward Design for Procedural Content Generation,https://arxiv.org/abs/2406.11875,2024-06-07,pilot-original-capped,6
+2406.10162,Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models,https://arxiv.org/abs/2406.10162,2024-06-14,pilot-original-capped,6
+2406.12845,Interpretable Preferences via Multi-Objective Reward Modeling and Mixture-of-Experts,https://arxiv.org/abs/2406.12845,2024-06-18,pilot-original-capped,6
+2407.03038,Towards Federated RLHF with Aggregated Client Preference for LLMs,https://arxiv.org/abs/2407.03038,2024-07-03,pilot-original-capped,6
+2409.15360,Reward-Robust RLHF in LLMs,https://arxiv.org/abs/2409.15360,2024-09-18,pilot-original-capped,6
+2409.12914,Evaluating Defences against Unsafe Feedback in RLHF,https://arxiv.org/abs/2409.12914,2024-09-19,pilot-original-capped,6
+2409.20370,The Perfect Blend: Redefining RLHF with Mixture of Judges,https://arxiv.org/abs/2409.20370,2024-09-30,pilot-original-capped,6
+2410.06491,Honesty to Subterfuge: In-Context Reinforcement Learning Can Make Honest Models Reward Hack,https://arxiv.org/abs/2410.06491,2024-10-09,pilot-original-capped,6
+2410.07025,CheXalign: Preference fine-tuning in chest X-ray interpretation models without human feedback,https://arxiv.org/abs/2410.07025,2024-10-09,pilot-original-capped,6
+2410.20187,Uncertainty-Penalized Direct Preference Optimization,https://arxiv.org/abs/2410.20187,2024-10-26,pilot-original-capped,6
+2410.21545,CARMO: Dynamic Criteria Generation for Context-Aware Reward Modelling,https://arxiv.org/abs/2410.21545,2024-10-28,pilot-original-capped,6
+2411.04712,SEE-DPO: Self Entropy Enhanced Direct Preference Optimization,https://arxiv.org/abs/2411.04712,2024-11-06,pilot-original-capped,6
+2411.09341,Approximated Variational Bayesian Inverse Reinforcement Learning for Large Language Model Alignment,https://arxiv.org/abs/2411.09341,2024-11-14,pilot-original-capped,6
+2501.04686,Unlocking Multimodal Mathematical Reasoning via Process Reward Model,https://arxiv.org/abs/2501.04686,2025-01-08,pilot-original-capped,6
+2501.13011,MONA: Myopic Optimization with Non-myopic Approval Can Mitigate Multi-step Reward Hacking,https://arxiv.org/abs/2501.13011,2025-01-22,pilot-original-capped,6
+2501.17030,Challenges in Ensuring AI Safety in DeepSeek-R1 Models: The Shortcomings of Reinforcement Learning Strategies,https://arxiv.org/abs/2501.17030,2025-01-28,pilot-original-capped,6
+2501.19358,The Energy Loss Phenomenon in RLHF: A New Perspective on Mitigating Reward Hacking,https://arxiv.org/abs/2501.19358,2025-01-31,pilot-original-capped,6
+2502.01456,Process Reinforcement through Implicit Rewards,https://arxiv.org/abs/2502.01456,2025-02-03,pilot-original-capped,6
+2502.02671,On Teacher Hacking in Language Model Distillation,https://arxiv.org/abs/2502.02671,2025-02-04,pilot-original-capped,6
+2502.06773,On the Emergence of Thinking in LLMs I: Searching for the Right Intuition,https://arxiv.org/abs/2502.06773,2025-02-10,pilot-original-capped,6
+2502.10325,Process Reward Models for LLM Agents: Practical Framework and Directions,https://arxiv.org/abs/2502.10325,2025-02-14,pilot-original-capped,6
+2502.12668,Evaluation of Best-of-N Sampling Strategies for Language Model Alignment,https://arxiv.org/abs/2502.12668,2025-02-18,pilot-original-capped,6
+2502.18770,Reward Shaping to Mitigate Reward Hacking in RLHF,https://arxiv.org/abs/2502.18770,2025-02-26,pilot-original-capped,6
+2503.05788,Emergent Abilities in Large Language Models: A Survey,https://arxiv.org/abs/2503.05788,2025-02-28,pilot-original-capped,6
+2502.21321,LLM Post-Training: A Deep Dive into Reasoning Large Language Models,https://arxiv.org/abs/2502.21321,2025-02-28,pilot-original-capped,6
+2503.11926,Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation,https://arxiv.org/abs/2503.11926,2025-03-14,pilot-original-capped,6
+2503.13551,Towards Hierarchical Multi-Step Reward Models for Enhanced Reasoning in Large Language Models,https://arxiv.org/abs/2503.13551,2025-03-16,pilot-original-capped,6
+2503.18013,Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models via Vision-Guided Reinforcement Learning,https://arxiv.org/abs/2503.18013,2025-03-23,pilot-original-capped,6
+2503.22230,Exploring Data Scaling Trends and Effects in Reinforcement Learning from Human Feedback,https://arxiv.org/abs/2503.22230,2025-03-28,pilot-original-capped,6
+2503.22480,Probabilistic Uncertain Reward Model,https://arxiv.org/abs/2503.22480,2025-03-28,pilot-original-capped,6
+2504.02193,More is Less: The Pitfalls of Multi-Model Synthetic Preference Data in DPO Safety Alignment,https://arxiv.org/abs/2504.02193,2025-04-03,pilot-original-capped,6
+2504.04524,Trust Region Preference Approximation: A simple and stable reinforcement learning algorithm for LLM reasoning,https://arxiv.org/abs/2504.04524,2025-04-06,pilot-original-capped,6
+2504.06141,Adversarial Training of Reward Models,https://arxiv.org/abs/2504.06141,2025-04-08,pilot-original-capped,6
+2504.07615,VLM-R1: A Stable and Generalizable R1-style Large Vision-Language Model,https://arxiv.org/abs/2504.07615,2025-04-10,pilot-original-capped,6
+2504.10045,CHARM: Calibrating Reward Models With Chatbot Arena Scores,https://arxiv.org/abs/2504.10045,2025-04-14,pilot-original-capped,6
+2504.13134,Energy-Based Reward Models for Robust Language Model Alignment,https://arxiv.org/abs/2504.13134,2025-04-17,pilot-original-capped,6
+2504.15275,Stop Summation: Min-Form Credit Assignment Is All Process Reward Model Needs for Reasoning,https://arxiv.org/abs/2504.15275,2025-04-21,pilot-original-capped,6
+2505.12843,Bias Fitting to Mitigate Length Bias of Reward Model in RLHF,https://arxiv.org/abs/2505.12843,2025-05-19,pilot-original-capped,6
+2505.14946,Reinforcement Learning from User Feedback,https://arxiv.org/abs/2505.14946,2025-05-20,pilot-original-capped,6
+2505.15034,RL Tango: Reinforcing Generator and Verifier Together for Language Reasoning,https://arxiv.org/abs/2505.15034,2025-05-21,pilot-original-capped,6
+2505.16265,Think-RM: Enabling Long-Horizon Reasoning in Generative Reward Models,https://arxiv.org/abs/2505.16265,2025-05-22,pilot-original-capped,6
+2505.17018,SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward,https://arxiv.org/abs/2505.17018,2025-05-22,pilot-original-capped,6
+2505.21493,Reinforcing General Reasoning without Verifiers,https://arxiv.org/abs/2505.21493,2025-05-27,pilot-original-capped,6
+2505.24369,Adversarial Preference Learning for Robust LLM Alignment,https://arxiv.org/abs/2505.24369,2025-05-30,pilot-original-capped,6
+2506.00103,Writing-Zero: Bridge the Gap Between Non-verifiable Tasks and Verifiable Rewards,https://arxiv.org/abs/2506.00103,2025-05-30,pilot-original-capped,6
+2506.05339,"Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models",https://arxiv.org/abs/2506.05339,2025-06-05,pilot-original-capped,6
+2506.11902,TreeRL: LLM Reinforcement Learning with On-Policy Tree Search,https://arxiv.org/abs/2506.11902,2025-06-13,pilot-original-capped,6
+2506.21594,Gazal-R1: Achieving State-of-the-Art Medical Reasoning with Parameter-Efficient Two-Stage Training,https://arxiv.org/abs/2506.21594,2025-06-18,pilot-original-capped,6
+2506.15651,AutoRule: Reasoning Chain-of-thought Extracted Rule-based Rewards Improve Preference Learning,https://arxiv.org/abs/2506.15651,2025-06-18,pilot-original-capped,6
+2506.22777,Teaching Models to Verbalize Reward Hacking in Chain-of-Thought Reasoning,https://arxiv.org/abs/2506.22777,2025-06-28,pilot-original-capped,6
+2507.01368,Activation Reward Models for Few-Shot Model Alignment,https://arxiv.org/abs/2507.01368,2025-07-02,pilot-original-capped,6
+2507.01551,Self-Guided Process Reward Optimization with Redefined Step-wise Advantage for Process Reinforcement Learning,https://arxiv.org/abs/2507.01551,2025-07-02,pilot-original-capped,6
+2507.04136,A Technical Survey of Reinforcement Learning Techniques for Large Language Models,https://arxiv.org/abs/2507.04136,2025-07-05,pilot-original-capped,6
+2507.05619,Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests,https://arxiv.org/abs/2507.05619,2025-07-08,pilot-original-capped,6
+2507.07375,Bradley-Terry and Multi-Objective Reward Modeling Are Complementary,https://arxiv.org/abs/2507.07375,2025-07-10,pilot-original-capped,6
+2507.08794,One Token to Fool LLM-as-a-Judge,https://arxiv.org/abs/2507.08794,2025-07-11,pilot-original-capped,6
+2507.17842,Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning,https://arxiv.org/abs/2507.17842,2025-07-23,pilot-original-capped,6
+2508.00410,Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models,https://arxiv.org/abs/2508.00410,2025-08-01,pilot-original-capped,6
+2508.03905,Sotopia-RL: Reward Design for Social Intelligence,https://arxiv.org/abs/2508.03905,2025-08-05,pilot-original-capped,6
+2508.04632,IFDECORATOR: Wrapping Instruction Following Reinforcement Learning with Verifiable Rewards,https://arxiv.org/abs/2508.04632,2025-08-06,pilot-original-capped,6
+2508.05613,Cooper: Co-Optimizing Policy and Reward Models in Reinforcement Learning for Large Language Models,https://arxiv.org/abs/2508.05613,2025-08-07,pilot-original-capped,6
+2508.05618,Learning to Reason for Factuality,https://arxiv.org/abs/2508.05618,2025-08-07,pilot-original-capped,6
+2508.07137,A Principled Loss Function for Direct Language Model Alignment,https://arxiv.org/abs/2508.07137,2025-08-10,pilot-original-capped,6
+2508.10355,Making Qwen3 Think in Korean with Reinforcement Learning,https://arxiv.org/abs/2508.10355,2025-08-14,pilot-original-capped,6
+2508.15811,From Clicks to Preference: A Multi-stage Alignment Framework for Generative Query Suggestion in Conversational System,https://arxiv.org/abs/2508.15811,2025-08-15,pilot-original-capped,6
+2508.12338,Wisdom of the Crowd: Reinforcement Learning from Coevolutionary Collective Feedback,https://arxiv.org/abs/2508.12338,2025-08-17,pilot-original-capped,6
+2508.14313,AIRL-S: Unifying Reinforcement Learning and Search-Based Test-Time Scaling via Adversarial Inverse Reinforcement Learning,https://arxiv.org/abs/2508.14313,2025-08-19,pilot-original-capped,6
+2508.14391,Hallucination-Resistant Relation Extraction via Dependency-Aware Sentence Simplification and Two-tiered Hierarchical Refinement,https://arxiv.org/abs/2508.14391,2025-08-20,pilot-original-capped,6
+2509.08826,RewardDance: Reward Scaling in Visual Generation,https://arxiv.org/abs/2509.08826,2025-09-10,pilot-original-capped,6
+2509.15557,Reward Hacking Mitigation using Verifiable Composite Rewards,https://arxiv.org/abs/2509.15557,2025-09-19,pilot-original-capped,6
+2509.19199,Agentic Reinforcement Learning with Implicit Step Rewards,https://arxiv.org/abs/2509.19199,2025-09-23,pilot-original-capped,6
+2509.20935,GALAX: Graph-Augmented Language Model for Explainable Reinforcement-Guided Subgraph Reasoning in Precision Medicine,https://arxiv.org/abs/2509.20935,2025-09-25,pilot-original-capped,6
+2509.21319,RLBFF: Binary Flexible Feedback to bridge between Human Feedback & Verifiable Rewards,https://arxiv.org/abs/2509.21319,2025-09-25,pilot-original-capped,6
+2509.24372,Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning,https://arxiv.org/abs/2509.24372,2025-09-29,pilot-original-capped,6
+2509.24713,Circuit-Aware Reward Training: A Mechanistic Framework for Longtail Robustness in RLHF,https://arxiv.org/abs/2509.24713,2025-09-29,pilot-original-capped,6
+2509.26209,Diversity-Incentivized Exploration for Versatile Reasoning,https://arxiv.org/abs/2509.26209,2025-09-30,pilot-original-capped,6
+2509.26578,Linking Process to Outcome: Conditional Reward Modeling for LLM Reasoning,https://arxiv.org/abs/2509.26578,2025-09-30,pilot-original-capped,6
+2510.00430,PromptLoop: Plug-and-Play Prompt Refinement via Latent Feedback for Diffusion Model Alignment,https://arxiv.org/abs/2510.00430,2025-10-01,pilot-original-capped,6
+2510.03231,Reward Models are Metrics in a Trench Coat,https://arxiv.org/abs/2510.03231,2025-10-03,pilot-original-capped,6
+2510.04885,RL Is a Hammer and LLMs Are Nails: A Simple Reinforcement Learning Recipe for Strong Prompt Injection,https://arxiv.org/abs/2510.04885,2025-10-06,pilot-original-capped,6
+2510.07038,Tool-Augmented Policy Optimization: Synergizing Reasoning and Adaptive Tool Use with Reinforcement Learning,https://arxiv.org/abs/2510.07038,2025-10-08,pilot-original-capped,6
+2510.07284,Online Rubrics Elicitation from Pairwise Comparisons,https://arxiv.org/abs/2510.07284,2025-10-08,pilot-original-capped,6
+2510.11498,ReLook: Vision-Grounded RL with a Multimodal LLM Critic for Agentic Web Coding,https://arxiv.org/abs/2510.11498,2025-10-13,pilot-original-capped,6
+2510.13694,Information-Theoretic Reward Modeling for Stable RLHF: Detecting and Mitigating Reward Hacking,https://arxiv.org/abs/2510.13694,2025-10-15,pilot-original-capped,6
+2510.14253,Towards Agentic Self-Learning LLMs in Search Environment,https://arxiv.org/abs/2510.14253,2025-10-16,pilot-original-capped,6
+2510.15859,InfiMed-ORBIT: Aligning LLMs on Open-Ended Complex Tasks via Rubric-Based Incremental Training,https://arxiv.org/abs/2510.15859,2025-10-17,pilot-original-capped,6
+2510.17891,TritonRL: Training LLMs to Think and Code Triton Without Cheating,https://arxiv.org/abs/2510.17891,2025-10-18,pilot-original-capped,6
+2510.18053,Adaptive Divergence Regularized Policy Optimization for Fine-tuning Generative Models,https://arxiv.org/abs/2510.18053,2025-10-20,pilot-original-capped,6
+2510.18232,ACTG-ARL: Differentially Private Conditional Text Generation with RL-Boosted Control,https://arxiv.org/abs/2510.18232,2025-10-21,pilot-original-capped,6
+2510.18849,Towards Faithful and Controllable Personalization via Critique-Post-Edit Reinforcement Learning,https://arxiv.org/abs/2510.18849,2025-10-21,pilot-original-capped,6
+2510.19050,Rectifying Shortcut Behaviors in Preference-based Reward Learning,https://arxiv.org/abs/2510.19050,2025-10-21,pilot-original-capped,6
+2510.20369,Ask a Strong LLM Judge when Your Reward Model is Uncertain,https://arxiv.org/abs/2510.20369,2025-10-23,pilot-original-capped,6
+2510.21053,A Reinforcement Learning Framework for Robust and Secure LLM Watermarking,https://arxiv.org/abs/2510.21053,2025-10-23,pilot-original-capped,6
+2510.23925,Latent Chain-of-Thought for Visual Reasoning,https://arxiv.org/abs/2510.23925,2025-10-27,pilot-original-capped,6
+2510.25528,Zero Reinforcement Learning Towards General Domains,https://arxiv.org/abs/2510.25528,2025-10-29,pilot-original-capped,6
+2511.09109,Thinking Forward and Backward: Multi-Objective Reinforcement Learning for Retrieval-Augmented Reasoning,https://arxiv.org/abs/2511.09109,2025-11-12,pilot-original-capped,6
+2511.09693,ConstrainedSQL: Training LLMs for Text2SQL via Constrained Reinforcement Learning,https://arxiv.org/abs/2511.09693,2025-11-12,pilot-original-capped,6
+2511.11881,Better LLM Reasoning via Dual-Play,https://arxiv.org/abs/2511.11881,2025-11-14,pilot-original-capped,6
+2511.16073,Mathematical Framework for Custom Reward Functions in Job Application Evaluation using Reinforcement Learning,https://arxiv.org/abs/2511.16073,2025-11-20,pilot-original-capped,6
+2511.18397,Natural Emergent Misalignment from Reward Hacking in Production RL,https://arxiv.org/abs/2511.18397,2025-11-23,pilot-original-capped,6
+2511.18437,Perceptual-Evidence Anchored Reinforced Learning for Multimodal Reasoning,https://arxiv.org/abs/2511.18437,2025-11-23,pilot-original-capped,6
+2512.02807,SR-GRPO: Stable Rank as an Intrinsic Geometric Reward for Large Language Model Alignment,https://arxiv.org/abs/2512.02807,2025-12-02,pilot-original-capped,6
+2512.06835,Decouple to Generalize: Context-First Self-Evolving Learning for Data-Scarce Vision-Language Reasoning,https://arxiv.org/abs/2512.06835,2025-12-07,pilot-original-capped,6
+2512.07407,Training Language Models to Use Prolog as a Tool,https://arxiv.org/abs/2512.07407,2025-12-08,pilot-original-capped,6
+2512.07478,Enhancing Agentic RL with Progressive Reward Shaping and Value-based Sampling Policy Optimization,https://arxiv.org/abs/2512.07478,2025-12-08,pilot-original-capped,6
+2512.07783,"On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models",https://arxiv.org/abs/2512.07783,2025-12-08,pilot-original-capped,6
+2512.08093,Training LLMs for Honesty via Confessions,https://arxiv.org/abs/2512.08093,2025-12-08,pilot-original-capped,6
+2512.20806,Safety Alignment of LMs via Non-cooperative Games,https://arxiv.org/abs/2512.20806,2025-12-23,pilot-original-capped,6
+2512.23760,"Audited Skill-Graph Self-Improvement for Agentic LLMs via Verifiable Rewards, Experience Synthesis, and Continual Memory",https://arxiv.org/abs/2512.23760,2025-12-28,pilot-original-capped,6
+2512.23461,Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance,https://arxiv.org/abs/2512.23461,2025-12-29,pilot-original-capped,6
+2601.06108,From RLHF to Direct Alignment: A Theoretical Unification of Preference Learning for Large Language Models,https://arxiv.org/abs/2601.06108,2026-01-03,pilot-original-capped,6
+2601.02036,GDRO: Group-level Reward Post-training Suitable for Diffusion Models,https://arxiv.org/abs/2601.02036,2026-01-05,pilot-original-capped,6
+2601.03468,Understanding Reward Hacking in Text-to-Image Reinforcement Learning,https://arxiv.org/abs/2601.03468,2026-01-06,pilot-original-capped,6
+2601.03948,Trade-R1: Bridging Verifiable Rewards to Stochastic Environments via Process-Level Reasoning Verification,https://arxiv.org/abs/2601.03948,2026-01-07,pilot-original-capped,6
+2601.04954,Precision over Diversity: High-Precision Reward Generalizes to Robust Instruction Following,https://arxiv.org/abs/2601.04954,2026-01-08,pilot-original-capped,6
+2601.05870,IIB-LPO: Latent Policy Optimization via Iterative Information Bottleneck,https://arxiv.org/abs/2601.05870,2026-01-09,pilot-original-capped,6
+2601.12995,Graph Reasoning Paradigm: Structured and Symbolic Reasoning with Topology-Aware Reinforcement Learning for Large Language Models,https://arxiv.org/abs/2601.12995,2026-01-19,pilot-original-capped,6
+2601.15141,CLEANER: Self-Purified Trajectories Boost Agentic Reinforcement Learning,https://arxiv.org/abs/2601.15141,2026-01-21,pilot-original-capped,6
+2601.15690,From Passive Metric to Active Signal: The Evolving Role of Uncertainty Quantification in Large Language Models,https://arxiv.org/abs/2601.15690,2026-01-22,pilot-original-capped,6
+2601.16483,FlowSE-GRPO: Training Flow Matching Speech Enhancement via Online Reinforcement Learning,https://arxiv.org/abs/2601.16483,2026-01-23,pilot-original-capped,6
+2601.17223,Beyond Outcome Verification: Verifiable Process Reward Models for Structured Reasoning,https://arxiv.org/abs/2601.17223,2026-01-23,pilot-original-capped,6
+2601.18533,From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for Reinforcement Learning of Open-ended Generation,https://arxiv.org/abs/2601.18533,2026-01-26,pilot-original-capped,6
+2601.20103,Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis,https://arxiv.org/abs/2601.20103,2026-01-27,pilot-original-capped,6
+2601.21350,Factored Causal Representation Learning for Robust Reward Modeling in RLHF,https://arxiv.org/abs/2601.21350,2026-01-29,pilot-original-capped,6
+2601.21847,READY: Reward Discovery for Meta-Black-Box Optimization,https://arxiv.org/abs/2601.21847,2026-01-29,pilot-original-capped,6
+2601.22664,Real-Time Aligned Reward Model beyond Semantics,https://arxiv.org/abs/2601.22664,2026-01-30,pilot-original-capped,6
+2601.22801,Clipping-Free Policy Optimization for Large Language Models,https://arxiv.org/abs/2601.22801,2026-01-30,pilot-original-capped,6
+2602.00857,Unifying Adversarial Robustness and Training Across Text Scoring Models,https://arxiv.org/abs/2602.00857,2026-01-31,pilot-original-capped,6
+2602.01103,Probing RLVR training instability through the lens of objective-level hacking,https://arxiv.org/abs/2602.01103,2026-02-01,pilot-original-capped,6
+2602.03806,COBALT: Contextual Bandit Learning with Offline Trajectories for Multi-Turn Code Generation,https://arxiv.org/abs/2602.03806,2026-02-03,pilot-original-capped,6
+2602.04663,Rethinking the Design Space of Reinforcement Learning for Diffusion Models: On the Importance of Likelihood Estimation Beyond Loss Design,https://arxiv.org/abs/2602.04663,2026-02-04,pilot-original-capped,6
+2602.05183,Data-Centric Interpretability for LLM-based Multi-Agent Reinforcement Learning,https://arxiv.org/abs/2602.05183,2026-02-05,pilot-original-capped,6
+2602.05885,Dr. Kernel: Reinforcement Learning Done Right for Triton Kernel Generations,https://arxiv.org/abs/2602.05885,2026-02-05,pilot-original-capped,6
+2602.05897,Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models,https://arxiv.org/abs/2602.05897,2026-02-05,pilot-original-capped,6
+2602.05946,f-GRPO and Beyond: Divergence-Based Reinforcement Learning Algorithms for General LLM Alignment,https://arxiv.org/abs/2602.05946,2026-02-05,pilot-original-capped,6
+2602.07774,GR2: Generative Reasoning Re-ranker,https://arxiv.org/abs/2602.07774,2026-02-08,pilot-original-capped,6
+2602.07832,rePIRL: Learn PRM with Inverse RL for LLM Reasoning,https://arxiv.org/abs/2602.07832,2026-02-08,pilot-original-capped,6
+2604.02341,Process Rewards for Outcome-Guided Reasoning Steps in LLM Reinforcement Learning,https://arxiv.org/abs/2604.02341,2026-02-08,pilot-original-capped,6
+2602.09305,"Reward Modeling for Reinforcement Learning-Based LLM Reasoning: Design, Challenges, and Evaluation",https://arxiv.org/abs/2602.09305,2026-02-10,pilot-original-capped,6
+2602.10006,"Answer First, Reason Later: Aligning Search Relevance via Mode-Balanced Reinforcement Learning",https://arxiv.org/abs/2602.10006,2026-02-10,pilot-original-capped,6
+2602.10623,Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling,https://arxiv.org/abs/2602.10623,2026-02-11,pilot-original-capped,6
+2602.10885,Reinforcing Chain-of-Thought Reasoning with Self-Evolving Rubrics,https://arxiv.org/abs/2602.10885,2026-02-11,pilot-original-capped,6
+2602.12394,Synthetic Interaction Data for Scalable Personalization in Large Language Models,https://arxiv.org/abs/2602.12394,2026-02-12,pilot-original-capped,6
+2602.14012,From SFT to RL: Demystifying the Post-Training Pipeline for LLM-based Vulnerability Detection,https://arxiv.org/abs/2602.14012,2026-02-15,pilot-original-capped,6
+2602.18037,Gradient Regularization Mitigates Reward Hacking in Reinforcement Learning from Human Feedback and Verifiable Rewards,https://arxiv.org/abs/2602.18037,2026-02-20,pilot-original-capped,6
+2602.19416,IR$^3$: Contrastive Inverse Reinforcement Learning for Interpretable Detection and Mitigation of Reward Hacking,https://arxiv.org/abs/2602.19416,2026-02-23,pilot-original-capped,6
+2602.21628,RuCL: Stratified Rubric-Based Curriculum Learning for Multimodal Large Language Model Reasoning,https://arxiv.org/abs/2602.21628,2026-02-25,pilot-original-capped,6
+2602.24040,RewardUQ: A Unified Framework for Uncertainty-Aware Reward Models,https://arxiv.org/abs/2602.24040,2026-02-27,pilot-original-capped,6
+2603.01481,Harmonizing Dense and Sparse Signals in Multi-turn RL: Dual-Horizon Credit Assignment for Industrial Sales Agents,https://arxiv.org/abs/2603.01481,2026-03-02,pilot-original-capped,6
+2603.02637,StitchCUDA: An Automated Multi-Agents End-to-End GPU Programing Framework with Rubric-based Agentic Reinforcement Learning,https://arxiv.org/abs/2603.02637,2026-03-03,pilot-original-capped,6
+2603.23509,Internal Safety Collapse in LLMs and Coding Agents,https://arxiv.org/abs/2603.23509,2026-03-04,pilot-original-capped,6
+2603.05881,Confidence Before Answering: A Paradigm Shift for Efficient LLM Uncertainty Estimation,https://arxiv.org/abs/2603.05881,2026-03-06,pilot-original-capped,6
+2603.07084,Countdown-Code: A Testbed for Studying The Emergence and Generalization of Reward Hacking in RLVR,https://arxiv.org/abs/2603.07084,2026-03-07,pilot-original-capped,6
+2603.08640,PostTrainBench: Can LLM Agents Automate LLM Post-Training?,https://arxiv.org/abs/2603.08640,2026-03-09,pilot-original-capped,6
+2603.12246,Examining Reasoning LLMs-as-Judges in Non-Verifiable LLM Post-Training,https://arxiv.org/abs/2603.12246,2026-03-12,pilot-original-capped,6
+2603.12826,Rethinking Multiple-Choice Questions for RLVR: Unlocking Potential via Distractor Design,https://arxiv.org/abs/2603.12826,2026-03-13,pilot-original-capped,6
+2603.13224,Visual-ERM: Reward Modeling for Visual Equivalence,https://arxiv.org/abs/2603.13224,2026-03-13,pilot-original-capped,6
+2603.17310,InfoDensity: Rewarding Information-Dense Traces for Efficient Reasoning,https://arxiv.org/abs/2603.17310,2026-03-18,pilot-original-capped,6
+2603.21175,Reward Sharpness-Aware Fine-Tuning for Diffusion Models,https://arxiv.org/abs/2603.21175,2026-03-22,pilot-original-capped,6
+2603.27742,TIR-Agent: Training an Explorative and Efficient Agent for Image Restoration,https://arxiv.org/abs/2603.27742,2026-03-29,pilot-original-capped,6
+2605.00012,Exploring LLM biases to manipulate AI search overview,https://arxiv.org/abs/2605.00012,2026-03-30,pilot-original-capped,6
+2603.28730,SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning,https://arxiv.org/abs/2603.28730,2026-03-30,pilot-original-capped,6
+2604.01476,From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering,https://arxiv.org/abs/2604.01476,2026-04-01,pilot-original-capped,6
+2604.10585,Calibration Collapse Under Sycophancy Fine-Tuning: How Reward Hacking Breaks Uncertainty Quantification in LLMs,https://arxiv.org/abs/2604.10585,2026-04-12,pilot-original-capped,6
+2604.10727,Tail-Aware Information-Theoretic Bounds for LLM Alignment under Heavy-Tailed Rewards,https://arxiv.org/abs/2604.10727,2026-04-12,pilot-original-capped,6
+2604.12500,"Safety Training Modulates Harmful Misalignment Under On-Policy RL, But Direction Depends on Environment Design",https://arxiv.org/abs/2604.12500,2026-04-14,pilot-original-capped,6
+2604.13602,"Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",https://arxiv.org/abs/2604.13602,2026-04-15,pilot-original-capped,6
+2604.14820,SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling,https://arxiv.org/abs/2604.14820,2026-04-16,pilot-original-capped,6
+2604.15149,LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking,https://arxiv.org/abs/2604.15149,2026-04-16,pilot-original-capped,6
+2604.16723,Debate as Reward: A Multi-Agent Reward System for Scientific Ideation via RL Post-Training,https://arxiv.org/abs/2604.16723,2026-04-17,pilot-original-capped,6
+2606.07520,TinyJudge: Unverifiable Constraint Alignment via Lightweight Specialist Ensembles,https://arxiv.org/abs/2606.07520,2026-04-19,pilot-original-capped,6
+2604.18639,Easy Samples Are All You Need: Self-Evolving LLMs via Data-Efficient Reinforcement Learning,https://arxiv.org/abs/2604.18639,2026-04-19,pilot-original-capped,6
+2604.17573,Beyond Static Snapshots: A Grounded Evaluation Framework for Language Models at the Agentic Frontier,https://arxiv.org/abs/2604.17573,2026-04-19,pilot-original-capped,6
+2604.17769,Reverse Constitutional AI: A Framework for Controllable Toxic Data Generation via Probability-Clamped RLAIF,https://arxiv.org/abs/2604.17769,2026-04-20,pilot-original-capped,6
+2604.20051,Bootstrapping Post-training Signals for Open-ended Tasks via Rubric-based Self-play on Pre-training Text,https://arxiv.org/abs/2604.20051,2026-04-21,pilot-original-capped,6
+2604.23488,Do Prompt-Elicited Trajectories Reflect Training-Time Reward Hacking? A Systematic Study on Monitoring Training-Time Reward Hacking in Code Generation,https://arxiv.org/abs/2604.23488,2026-04-26,pilot-original-capped,6
+2604.26130,reward-lens: A Mechanistic Interpretability Library for Reward Models,https://arxiv.org/abs/2604.26130,2026-04-28,pilot-original-capped,6
+2604.28087,"Towards Neuro-symbolic Causal Rule Synthesis, Verification, and Evaluation Grounded in Legal and Safety Principles",https://arxiv.org/abs/2604.28087,2026-04-30,pilot-original-capped,6
+2605.01643,AI Alignment via Incentives and Correction,https://arxiv.org/abs/2605.01643,2026-05-02,pilot-original-capped,6
+2605.02964,Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use,https://arxiv.org/abs/2605.02964,2026-05-03,pilot-original-capped,6
+2605.07105,Theoretical Limits of Language Model Alignment,https://arxiv.org/abs/2605.07105,2026-05-08,pilot-original-capped,6
+2605.08063,Flow-OPD: On-Policy Distillation for Flow Matching Models,https://arxiv.org/abs/2605.08063,2026-05-08,pilot-original-capped,6
+2605.10141,FormalRewardBench: A Benchmark for Formal Theorem Proving Reward Models,https://arxiv.org/abs/2605.10141,2026-05-11,pilot-original-capped,6
+2605.18864,SAGE: Shaping Anchors for Guided Exploration in RLVR of LLMs,https://arxiv.org/abs/2605.18864,2026-05-15,pilot-original-capped,6
+2605.17958,Enhancing the Code Reasoning Capabilities of LLMs via Consistency-based Reinforcement Learning,https://arxiv.org/abs/2605.17958,2026-05-18,pilot-original-capped,6
+2605.18721,General Preference Reinforcement Learning,https://arxiv.org/abs/2605.18721,2026-05-18,pilot-original-capped,6
+2605.22620,Two is better than one: A Collapse-free Multi-Reward RLIF Training Framework,https://arxiv.org/abs/2605.22620,2026-05-21,pilot-original-capped,6
+2605.24076,Causality as the Statistical Conscience of Artificial Intelligence: From Pearl's Ladder to Trustworthy Machines,https://arxiv.org/abs/2605.24076,2026-05-22,pilot-original-capped,6
+2605.25189,Directional Alignment Mitigates Reward Hacking in Reinforcement Learning for Language Models,https://arxiv.org/abs/2605.25189,2026-05-24,pilot-original-capped,6
+2605.25198,Hide to Guide: Learning via Semantic Masking,https://arxiv.org/abs/2605.25198,2026-05-24,pilot-original-capped,6
+2605.26952,Efficient Agentic Reinforcement Learning with On-Policy Intrinsic Knowledge Boundary Enhancement,https://arxiv.org/abs/2605.26952,2026-05-26,pilot-original-capped,6
+2605.27996,Reward Bias Substitution: Single-Axis Bias Mitigations Redirect Optimization Pressure,https://arxiv.org/abs/2605.27996,2026-05-27,pilot-original-capped,6
+2605.29502,Source-Grounded Semantic Reinforcement Learning for Low-Resource Target-Language Generation,https://arxiv.org/abs/2605.29502,2026-05-28,pilot-original-capped,6
+2605.31584,LongTraceRL: Learning Long-Context Reasoning from Search Agent Trajectories with Rubric Rewards,https://arxiv.org/abs/2605.31584,2026-05-29,pilot-original-capped,6
+2606.01934,HMPO: Hybrid Median-length Policy Optimization for Chain-of-Thought Compression,https://arxiv.org/abs/2606.01934,2026-06-01,pilot-original-capped,6
+2606.03238,"When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Evaluator Gaming",https://arxiv.org/abs/2606.03238,2026-06-02,pilot-original-capped,6
+2606.04075,"Large Language Models Hack Rewards, and Society",https://arxiv.org/abs/2606.04075,2026-06-02,pilot-original-capped,6
+2606.04145,EvalStop: Using World Feedback to Detect and Correct Reward Overoptimization in Multi-Tenant RLHF Platforms,https://arxiv.org/abs/2606.04145,2026-06-02,pilot-original-capped,6
+2606.04847,MusaCoder: Native GPU Kernel Generation with Full-Stack Training on Moore Threads GPU,https://arxiv.org/abs/2606.04847,2026-06-03,pilot-original-capped,6
+2606.04923,"Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",https://arxiv.org/abs/2606.04923,2026-06-03,pilot-original-capped,6
+2606.08728,"Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery",https://arxiv.org/abs/2606.08728,2026-06-07,pilot-original-capped,6
+2606.09447,AliyunConsoleAgent: Training Web Agents in Real-World Cloud Environments via Distillation and Reinforcement Learning,https://arxiv.org/abs/2606.09447,2026-06-08,pilot-original-capped,6
+2606.12590,Analyzing and Improving Fine-grained Preference Optimization in Medical LVLMs,https://arxiv.org/abs/2606.12590,2026-06-10,pilot-original-capped,6
+2606.14199,OdysSim: Building Foundation Models for Human Behavior Simulation,https://arxiv.org/abs/2606.14199,2026-06-12,pilot-original-capped,6
+2606.15385,Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds,https://arxiv.org/abs/2606.15385,2026-06-13,pilot-original-capped,6
+2606.19818,Uncertainty-Aware Reward Modeling for Stable RLHF,https://arxiv.org/abs/2606.19818,2026-06-18,pilot-original-capped,6
+2606.21458,Post-Training Speech Enhancement Language Models with Perceptual Rewards,https://arxiv.org/abs/2606.21458,2026-06-19,pilot-original-capped,6
+2606.27180,Automating Potential-based Reward Shaping with Vision Language Model Guidance,https://arxiv.org/abs/2606.27180,2026-06-25,pilot-original-capped,6
+2606.27291,Designing Reward Signals for Portable Query Generation: A Case Study in Industrial Semantic Job Search,https://arxiv.org/abs/2606.27291,2026-06-25,pilot-original-capped,6
+2607.04332,On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models,https://arxiv.org/abs/2607.04332,2026-07-05,pilot-original-capped,6
+2607.09492,Multimodal Reward Hacking in Reinforcement Learning,https://arxiv.org/abs/2607.09492,2026-07-10,pilot-original-capped,6
+2607.18110,LLM-as-a-Coach: Experiential Learning for Non-Verifiable Tasks,https://arxiv.org/abs/2607.18110,2026-07-20,pilot-original-capped,6
+2607.18966,Measuring Reward-Seeking via Contrastive Belief Updates,https://arxiv.org/abs/2607.18966,2026-07-21,pilot-original-capped,6
+2608.06179,SAGA: Score-Weighted Adaptive Generation Alignment for Low-Resource Nordic Language Models,https://arxiv.org/abs/2608.06179,2026-08-06,pilot-original-capped,6
+2608.11669,Rubric Dropout: A Simple Way to Mitigate Reward Hacking in Rubric-Based RL,https://arxiv.org/abs/2608.11669,2026-08-12,pilot-original-capped,6
+2608.17393,LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents,https://arxiv.org/abs/2608.17393,2026-08-18,pilot-original-capped,6
+2608.17776,Debate Training Reduces Reward Hacking in RLAIF,https://arxiv.org/abs/2608.17776,2026-08-18,pilot-original-capped,6
+2608.24135,Robust Code RL via Faulty-Code-Driven Test case Synthesis and Dense Reward Shaping,https://arxiv.org/abs/2608.24135,2026-08-25,pilot-original-capped,6
+2608.27505,A Survey on Rubric-Guided Reinforcement Learning for Language Models,https://arxiv.org/abs/2608.27505,2026-08-27,pilot-original-capped,6
+2609.00213,Uncovering and Mitigating Aggregation-Induced Reward Hacking in Multi-Reward Reinforcement Learning,https://arxiv.org/abs/2609.00213,2026-08-31,pilot-original-capped,6
+2609.06649,Inducing Emergent Misalignment from Reward Hacks with Iterative DPO,https://arxiv.org/abs/2609.06649,2026-09-06,pilot-original-capped,6
+2609.12607,Direct Preference Density Alignment for Conversational Audio Equalization,https://arxiv.org/abs/2609.12607,2026-09-11,pilot-original-capped,6
+2609.14896,Forty Shades of Blue: Quality-Diversity Alignment via Mode-Conditioned Reinforcement Learning,https://arxiv.org/abs/2609.14896,2026-09-14,pilot-original-capped,6
+2609.18642,STRETCH the Boundaries: A Unified Self-Taught Framework for Progressive LLM Evolution,https://arxiv.org/abs/2609.18642,2026-09-16,pilot-original-capped,6
+2609.22978,DeepSeek Elastic Compute (DSec): A Sandbox Infrastructure for Effective Agentic Training at Scale,https://arxiv.org/abs/2609.22978,2026-09-19,pilot-original-capped,6
+2609.27572,DCRL: Decoupling and Coupling Reinforcement Learning via Policy-Reward Manifold Alignment,https://arxiv.org/abs/2609.27572,2026-09-23,pilot-original-capped,6
+2609.29429,Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a Zero-Shot Detector of AI Alignment Failures,https://arxiv.org/abs/2609.29429,2026-09-24,pilot-original-capped,6
+2609.31855,PHIRL: Aligning Learned Rewards with Task Progress for Inverse Reinforcement Learning,https://arxiv.org/abs/2609.31855,2026-09-25,pilot-original-capped,6
+2609.31911,Enhancing Visual Reasoning in Chest X-Ray Report Generation Using Reinforcement Learning,https://arxiv.org/abs/2609.31911,2026-09-25,pilot-original-capped,6
+2609.33221,RMB: Reward Model Boosting Mitigates Reward Hacking,https://arxiv.org/abs/2609.33221,2026-09-27,pilot-original-capped,6
+2609.33989,RewardExplainer: Learning Reward Model Explanations from Counterfactual Preference Feedback,https://arxiv.org/abs/2609.33989,2026-09-27,pilot-original-capped,6
+2609.35677,"Verifier Errors in RLVR: Reward Hacking, Limits of Feedback, and Selective Control",https://arxiv.org/abs/2609.35677,2026-09-28,pilot-original-capped,6
+2610.00332,The Weakest Link: Distilling LLM Reasoning with Worst-Case Constrained Reinforcement Learning,https://arxiv.org/abs/2610.00332,2026-09-29,pilot-original-capped,6
+2609.39533,CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL,https://arxiv.org/abs/2609.39533,2026-09-30,pilot-original-capped,6
+2610.01800,LineupRL: Verifiable Reinforcement Learning for Time Series Captioning via Caption-to-Series Identification,https://arxiv.org/abs/2610.01800,2026-10-01,pilot-original-capped,6
+2610.02588,Open-Endedness Bench: Measuring Epistemic Process from Agent Records,https://arxiv.org/abs/2610.02588,2026-10-01,pilot-original-capped,6
+2610.02781,OPD Before RL: Warm-Starting Rubric-Based RL with On-Policy Distillation,https://arxiv.org/abs/2610.02781,2026-10-02,pilot-original-capped,6
+2610.03055,hacktrace: behavior-supervised detection of reward hacking during code generation,https://arxiv.org/abs/2610.03055,2026-10-02,pilot-original-capped,6
+2610.03185,Gains and Collapse in On-Policy Distillation:A Reinforcement Learning Perspective,https://arxiv.org/abs/2610.03185,2026-10-02,pilot-original-capped,6
+2610.05308,RubricArmor: Adversarial Evolution Improves LLM-Based Rubric Generation,https://arxiv.org/abs/2610.05308,2026-10-04,pilot-original-capped,6
+2610.10942,StoreBench: A Live-Commerce Environment for Evaluating and Training Autonomous Operator Agents,https://arxiv.org/abs/2610.10942,2026-10-07,pilot-original-capped,6
+2610.11123,When Interfaces Speak: Data-Aware Generative UI Harness for Active Interaction,https://arxiv.org/abs/2610.11123,2026-10-08,pilot-original-capped,6
+2610.11281,How to post-train on a surrogate: Envelope sampling mitigates reward hacking,https://arxiv.org/abs/2610.11281,2026-10-08,pilot-original-capped,6
+2610.14976,Metric-Driven Reinforcement Learning for Object Hallucination Reduction in LVLM-Based Image Captioning,https://arxiv.org/abs/2610.14976,2026-10-10,pilot-original-capped,6
+2610.17062,Gradient Routing Localizes and Removes Unintended Behaviors in RL,https://arxiv.org/abs/2610.17062,2026-10-12,pilot-original-capped,6
+2610.21404,Multi-Reward Hacking: From Aggregation-Induced Drift to Trust-Anchored Defense,https://arxiv.org/abs/2610.21404,2026-10-15,pilot-original-capped,6
+2610.22217,Skill-Decoupled On-Policy Expert Distillation for Unified Vision-Language Models,https://arxiv.org/abs/2610.22217,2026-10-15,pilot-original-capped,6
+2610.26496,Mitigating Reward Hacking in Preference Reward Models with Evolving Penalties,https://arxiv.org/abs/2610.26496,2026-10-19,pilot-original-capped,6
+2610.28303,Reward Misspecification Degrades Chain-of-Thought Monitorability,https://arxiv.org/abs/2610.28303,2026-10-20,pilot-original-capped,6
+2610.28707,SimHack: Predicting the onset of detectable reward hacking before RL training,https://arxiv.org/abs/2610.28707,2026-10-20,pilot-original-capped,6
+2610.28819,LIFT: Scoped Constraints for Evaluating and Training Instruction Following,https://arxiv.org/abs/2610.28819,2026-10-20,pilot-original-capped,6
+2610.35497,When Fine-Grained Credit Assignment Helps and Hurts: Multimodal Agentic Reinforcement Learning through Video Editing,https://arxiv.org/abs/2610.35497,2026-10-26,pilot-original-capped,6
+2610.37451,Interpretable Meta-Policies for Neural Decision Making,https://arxiv.org/abs/2610.37451,2026-10-27,pilot-original-capped,6
+2610.38882,Aligning Autoresearch: Co-Improvement between Agents and Humans,https://arxiv.org/abs/2610.38882,2026-10-28,pilot-original-capped,6
+2610.39835,Aligning Medical Vision Language Models at the Capability Boundary with Entropy Adaptive Rubric Grounding,https://arxiv.org/abs/2610.39835,2026-10-29,pilot-original-capped,6
+2611.01313,Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues,https://arxiv.org/abs/2611.01313,2026-10-31,pilot-original-capped,6
+2611.03627,Not All Reasoning Generalizes: A Case Study on Learning Generalizable Reasoning Strategies in RLVR,https://arxiv.org/abs/2611.03627,2026-11-02,pilot-original-capped,6
+2611.05151,Catalyzing Interactive HTML Generation Capabilities via High-Fidelity Reinforcement Learning,https://arxiv.org/abs/2611.05151,2026-11-03,pilot-original-capped,6
+2611.07939,WAM-Sim0.1: World Anchored Memory Meets Online RL for Consistent and Realistic Driving Simulation,https://arxiv.org/abs/2611.07939,2026-11-05,pilot-original-capped,6
+2611.09828,Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL,https://arxiv.org/abs/2611.09828,2026-11-06,pilot-original-capped,6
+2611.10404,Coding or Cheating? An Investigation of Frontier Coding LLMs,https://arxiv.org/abs/2611.10404,2026-11-07,pilot-original-capped,6
+2611.15346,Towards Better Legal Reasoning LLMs: Signal Balancing and Reward Scheduling,https://arxiv.org/abs/2611.15346,2026-11-11,pilot-original-capped,6
+2611.25135,Calibrated Decision Rewards: Training Language Models with a Judge That Knows How Sure It Is,https://arxiv.org/abs/2611.25135,2026-11-18,pilot-original-capped,6
+2611.31821,Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models,https://arxiv.org/abs/2611.31821,2026-11-24,pilot-original-capped,6
+2611.33470,"Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",https://arxiv.org/abs/2611.33470,2026-11-24,pilot-original-capped,6
+2611.35282,Prompt Optimization Makes Reward Hacking Legible,https://arxiv.org/abs/2611.35282,2026-11-25,pilot-original-capped,6
+2611.37159,Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory,https://arxiv.org/abs/2611.37159,2026-11-27,pilot-original-capped,6
+2611.38551,Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes,https://arxiv.org/abs/2611.38551,2026-11-28,pilot-original-capped,6
+2611.40092,"Decision-Observable Reinforcement Learning: Priced Audits, Verified Outcomes, and Certified Memory",https://arxiv.org/abs/2611.40092,2026-11-29,pilot-original-capped,6

@@ -45,9 +45,9 @@ so use separate output directories for searches that use different syntax.
   count, and any exception surfaced by the adapter. The command exits with
   status 1 if a search raises an exception, while saving successful results.
 
-The arXiv adapter returns up to 200 records per query and DBLP requests up to
-100. Split broad searches into narrower queries and record caps when reporting
-coverage. The example filters arXiv submissions through November 30, 2026 UTC.
+The arXiv adapter paginates to the provider total, splits oversized date windows,
+and saves response and query logs. DBLP still requests up to 100. Split or
+page capped non-arXiv searches before claiming coverage. The example filters arXiv submissions through November 30, 2026 UTC.
 DBLP returns year-level metadata here, so verify dates for cutoff-year records
 during screening. Review duplicate versions and venue eligibility manually
 before counting included studies. The Google Scholar and ResearchGate adapters
@@ -147,3 +147,24 @@ Use papers_dedup.csv (1,679 rows with title, authors, abstract, source, URL and 
 
 Screen the eligible corpus in batches and persist your judgments as you go. Use actual semantic screening by the requested model, not a keyword ranking relabeled as model judgment; code is useful for parsing, deduplication, batching and export. Use stable source row IDs starting at P001 and deduplicate by normalized title and DOI/arXiv identity. Aim for about 220 real candidates, with core, supporting and clearly labeled borderline tiers; do not pad with irrelevant records. Preserve the decision reason and source evidence, the paper link, bibliographic details, and blank human decision/notes fields. Log excluded, unassessed and missing-abstract records separately, report counts and coverage accurately, and never call a title-only or skipped record verified. Export a ranked, deduplicated reviewer CSV and report the verified model and effort. Leave the old shortlist untouched.
 ```
+
+## Search coverage before filtering
+
+The normal arXiv entry point now pages to the provider-reported total and saves evidence under
+`<output-dir>/arxiv-audit/`. Partial results, changed counts, duplicate pages, and provider failures
+are surfaced as errors, not successful empty searches. The built-in search families cover
+execution-based SQL, formal proof, compiler/test feedback, verifier error, instruction following,
+interactive agents, process rewards, and execution/retrieval. They do not score or exclude research papers.
+
+```bash
+python main.py --survey-arxiv --arxiv-since 2020-01-01 --arxiv-cutoff 2026-11-30   --output-dir survey-search/arxiv-coverage
+python -m unittest -v test_survey_retrieval
+```
+
+Use a fresh output directory. The 261-paper review queue and its pinned input are historical
+artifacts and were not modified by this fix. GitHub stores a [Gemini comparison](gemini-deep-research-comparison.csv),
+[earlier benchmark](survey-retrieval-benchmark.csv), [query log](survey-retrieval-pilot-query-log.jsonl)
+and [pilot paper index](survey-retrieval-pilot-paper-index.csv). Old exports covered 12 of 37 topical
+Deep Research references, and the arXiv pilot found 13 more. The other 12 were unmatched in
+the checked exports. This is not a random recall estimate or proof of exhaustive coverage.
+Recover missing studies through more provider, venue, and citation searches before filtering again.

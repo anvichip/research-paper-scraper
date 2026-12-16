@@ -9,7 +9,7 @@ from utils.duplicates import remove_duplicates_by_title
 
 SOURCE_MODULES = {
     "openalex": ("scrapers.openalex", "OpenAlexScraper"),
-    "arxiv": ("scrapers.arxiv", "ArxivScraper"),
+    "arxiv": ("survey_retrieval", "PaginatedArxivScraper"),
     "dblp": ("scrapers.dblp", "DBLPScraper"),
     "google_scholar": ("scrapers.google_scholar", "GoogleScholarScraper"),
     "researchgate": ("scrapers.researchgate", "ResearchGateScraper"),
@@ -72,7 +72,10 @@ def save_to_csv(papers, filename="papers.csv", *, matches=None):
 
 def main():
     parser = argparse.ArgumentParser(description="Collect candidate research papers.")
-    parser.add_argument("--query", action="append", required=True, help="Repeat for multiple queries.")
+    parser.add_argument("--query", action="append", help="Repeat for multiple queries.")
+    parser.add_argument("--survey-arxiv", action="store_true", help="Use the built-in survey search families; no screening.")
+    parser.add_argument("--arxiv-since", type=date.fromisoformat, metavar="YYYY-MM-DD")
+    parser.add_argument("--arxiv-cutoff", type=date.fromisoformat, metavar="YYYY-MM-DD")
     parser.add_argument("--source", action="append", choices=SOURCE_MODULES, help="Repeat for multiple sources.")
     parser.add_argument("--output-dir", type=Path, default=Path("."))
     parser.add_argument("--openalex-limit", type=int, default=500)
@@ -81,11 +84,30 @@ def main():
     if args.openalex_limit < 1:
         parser.error("--openalex-limit must be positive")
 
+    if args.arxiv_since and args.arxiv_cutoff and args.arxiv_since > args.arxiv_cutoff:
+        parser.error("--arxiv-since must be on or before --arxiv-cutoff")
+    if args.survey_arxiv:
+        if args.source and args.source != ["arxiv"]:
+            parser.error("--survey-arxiv is arXiv-only; run other sources separately")
+        if args.output_dir.resolve() == Path(".").resolve():
+            parser.error("Give --survey-arxiv a fresh --output-dir; existing corpus files must not be overwritten")
+        from survey_retrieval import SURVEY_QUERIES
+        args.query = [q for _,q in SURVEY_QUERIES] + (args.query or [])
+        args.source = ["arxiv"]
+        args.arxiv_cutoff = args.arxiv_cutoff or date(2026, 11, 30)
+    if not args.query:
+        parser.error("use --query or --survey-arxiv")
+    if args.survey_arxiv and args.output_dir.exists():
+        parser.error("Survey retrieval requires a fresh --output-dir")
     search_log = []
     matches = []
     papers = run_pipeline(
         args.query, args.source or ["arxiv", "dblp"], search_log=search_log, matches=matches,
-        source_options={"openalex": {"limit": args.openalex_limit, "cutoff": args.openalex_cutoff}},
+        source_options={
+            "openalex": {"limit": args.openalex_limit, "cutoff": args.openalex_cutoff},
+            "arxiv": {"since": args.arxiv_since, "cutoff": args.arxiv_cutoff,
+                      "audit_dir": args.output_dir / "arxiv-audit"},
+        },
     )
     args.output_dir.mkdir(parents=True, exist_ok=True)
     raw_path = args.output_dir / "papers.csv"
