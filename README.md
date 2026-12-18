@@ -151,10 +151,11 @@ Screen the eligible corpus in batches and persist your judgments as you go. Use 
 ## Search coverage before filtering
 
 The normal arXiv entry point now pages to the provider-reported total and saves evidence under
-`<output-dir>/arxiv-audit/`. Partial results, changed counts, duplicate pages, and provider failures
-are surfaced as errors, not successful empty searches. The built-in search families cover
-execution-based SQL, formal proof, compiler/test feedback, verifier error, instruction following,
-interactive agents, process rewards, and execution/retrieval. They do not score or exclude research papers.
+`<output-dir>/arxiv-audit/`. If an arXiv date window fails, successful sibling windows are retained
+with `query_status=partial`, failed-window records are not exported, and the program exits nonzero.
+Do not treat a partial export as an exhausted search. The built-in search families cover execution-based SQL, formal proof, compiler/test feedback,
+verifier error, instruction following, interactive agents, process rewards, execution/retrieval,
+early text-generation rewards, translation feedback, and structured multimodal tasks. They do not score or exclude research papers.
 
 ```bash
 python main.py --survey-arxiv --arxiv-since 2020-01-01 --arxiv-cutoff 2026-11-30   --output-dir survey-search/arxiv-coverage
@@ -168,3 +169,16 @@ and [pilot paper index](survey-retrieval-pilot-paper-index.csv). Old exports cov
 Deep Research references, and the arXiv pilot found 13 more. The other 12 were unmatched in
 the checked exports. This is not a random recall estimate or proof of exhaustive coverage.
 Recover missing studies through more provider, venue, and citation searches before filtering again.
+
+## Review handoff
+
+Start with the [review workflow](survey-review-workflow.md) and [311-row worklist](survey-review-worklist.csv):
+261 original Gemini/Sol leads (unchanged) plus a separate [50-record review supplement](survey-review-supplement.csv)
+from historical and known-gap discovery. The supplement is not a new Gemini/Sol pass or final inclusions.
+[Evidence notes on five benchmark seeds](survey-seed-evidence.md) and a [coding template](survey-evidence-template.csv)
+support the full-text review; human decisions and second-reader signoff are not filled in.
+
+The [year distribution](survey-year-distribution.csv) uses stored metadata years.
+The [50-row rejection audit](survey-rejection-spot-check.csv) covers only explicit Sol exclusions:
+47 remain exclusions, three are optional comparison/background, no clear core misses in this sample.
+The [known-ID backfill](survey-known-id-supplement.csv) is separate from organic search coverage.

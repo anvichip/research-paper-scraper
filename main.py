@@ -4,6 +4,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from models.paper import Paper
+from survey_retrieval import IncompleteArxivSearch
 from utils.duplicates import remove_duplicates_by_title
 
 
@@ -37,13 +38,17 @@ def run_pipeline(keywords, sources, *, search_log=None, matches=None, source_opt
                 if source not in scrapers:
                     scrapers[source] = load_scraper(source, **options)
                 papers = scrapers[source].search(keyword)
+            except IncompleteArxivSearch as exc:
+                papers = exc.papers
+                error = str(exc)
+                print(f"Error in {source} for {keyword!r}: {error}")
             except Exception as exc:
                 papers = []
                 error = str(exc) or type(exc).__name__
                 print(f"Error in {source} for {keyword!r}: {error}")
             all_papers.extend(papers)
             if matches is not None:
-                matches.extend((paper, keyword) for paper in papers)
+                matches.extend((paper, keyword, "partial" if error else "complete") for paper in papers)
             if search_log is not None:
                 search_log.append({
                     "started_at_utc": started_at,
@@ -53,6 +58,7 @@ def run_pipeline(keywords, sources, *, search_log=None, matches=None, source_opt
                     "requested_limit": options.get("limit"),
                     "publication_cutoff": options.get("cutoff"),
                     "limit_reached": len(papers) == options.get("limit"),
+                    "query_status": "partial" if error and papers else "failed" if error else "complete",
                     "error": error,
                 })
     return all_papers
@@ -62,8 +68,8 @@ def save_to_csv(papers, filename="papers.csv", *, matches=None):
     fields = list(Paper("", [], "", "", "", None).to_dict())
     rows = (paper.to_dict() for paper in papers)
     if matches is not None:
-        fields.append("query")
-        rows = (dict(paper.to_dict(), query=query) for paper, query in matches)
+        fields.extend(("query", "query_status"))
+        rows = (dict(paper.to_dict(), query=query, query_status=status) for paper, query, status in matches)
     with open(filename, "w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()

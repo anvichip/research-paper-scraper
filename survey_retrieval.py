@@ -74,6 +74,7 @@ def collect(client, base, since, until, writer, log):
             event["status"] = "split"
         else:
             seen = set()
+            validated = []
             for off in range(0,max(1,expected),PAGE):
                 if off:
                     root,path,sha = client.fetch(dict(params,start=off))
@@ -88,8 +89,10 @@ def collect(client, base, since, until, writer, log):
                     if parsed["id"] in seen:
                         raise RuntimeError(f"Duplicate within shard: {parsed['id']}")
                     seen.add(parsed["id"])
-                    writer.writerow(dict(parsed,query=base,window_start=since,window_end=until,raw_page=path))
-                    event["returned"] += 1
+                    validated.append(dict(parsed,query=base,window_start=since,window_end=until,raw_page=path))
+            for candidate in validated:
+                writer.writerow(candidate)
+                event["returned"] += 1
             event["status"] = "complete"
     except Exception as exc:
         event.update(status="failed",error=f"{type(exc).__name__}: {exc}")
@@ -140,7 +143,23 @@ SURVEY_QUERIES = (
     ("interactive-agents", phrases("tool use","interactive environments","web agents","device control","multi-turn RL") + " AND " + RL + " AND " + MODEL),
     ("process-reward", phrases("process reward","process supervision","outcome-based feedback","credit assignment") + " AND " + RL + " AND " + MODEL),
     ("execution-retrieval", phrases("execution feedback","code generation","query rewriting","search engine") + " AND " + RL + " AND " + MODEL),
+    ("early-text-proxies", phrases("summarization","sentence compression","text generation")
+       + " AND " + RL + " AND " + phrases("entailment","reward","factual consistency","unlikelihood")),
+    ("translation-feedback", phrases("machine translation","entity translation","multilingual translation")
+       + " AND (" + RL + ' OR abs:"GRPO" OR ti:"GRPO") AND '
+       + phrases("reward","verification","verifiable rewards","quality estimation")),
+    ("structured-multimodal", phrases("table understanding","table reasoning","chart reasoning","table-to-latex")
+       + " AND (" + RL + ' OR abs:"GRPO" OR ti:"GRPO") AND '
+       + phrases("reward","verifiable","verification")),
+
 )
+
+class IncompleteArxivSearch(RuntimeError):
+    """Carries rows from fully validated sibling windows of a failed query."""
+    def __init__(self, papers):
+        super().__init__("Incomplete arXiv search. See arxiv-audit/queries.jsonl for incomplete windows.")
+        self.papers = papers
+
 
 class PaginatedArxivScraper:
     """Adapter for the normal scraper entry point. Errors are never empty success."""
@@ -177,8 +196,7 @@ class PaginatedArxivScraper:
             def writerow(self,row): self.rows.append(row)
         writer = Collector()
         with self.log.open("a",encoding="utf-8") as log:
-            if not collect(self.client,query,first,last,writer,log):
-                raise RuntimeError("Incomplete arXiv search. See arxiv-audit/queries.jsonl for incomplete windows.")
+            complete = collect(self.client,query,first,last,writer,log)
         result=[]
         for r in writer.rows:
             first_pub = r["published"][:10]
@@ -186,4 +204,6 @@ class PaginatedArxivScraper:
                                 r["id"],int(first_pub[:4]) if first_pub else None,
                                 doi=r["doi"],publication_date=first_pub,
                                 open_access_url=r["id"].replace("/abs/","/pdf/",1)))
+        if not complete:
+            raise IncompleteArxivSearch(result)
         return result

@@ -1,0 +1,6 @@
+id,title,published,doi,route,source_evidence_url,decision,notes
+2211.14275,Solving math word problems with process- and outcome-based feedback,2022-11-25,,"known-ID supplement, not search replay or holdout",https://arxiv.org/abs/2211.14275,,
+2505.19030,RECAST: Expanding the Boundaries of LLMs' Complex Instruction Following with Multi-Constraint Data,2025-05-25,,"known-ID supplement, not search replay or holdout",https://arxiv.org/abs/2505.19030,,
+2504.08600,SQL-R1: Training Natural Language to SQL Reasoning Model By Reinforcement Learning,2025-04-11,,"known-ID supplement, not search replay or holdout",https://arxiv.org/abs/2504.08600,,
+2604.22074,Outcome Rewards Do Not Guarantee Verifiable or Causally Important Reasoning,2026-04-23,,"known-ID supplement, not search replay or holdout",https://arxiv.org/abs/2604.22074,,
+2504.03160,DeepResearcher: Scaling Deep Research via Reinforcement Learning in Real-world Environments,2025-04-04,,"known-ID supplement, not search replay or holdout",https://arxiv.org/abs/2504.03160,,

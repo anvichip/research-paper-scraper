@@ -56,4 +56,44 @@ class CollectorTests(unittest.TestCase):
             ok, rows, logs=self.run_case(lambda p:(2 if p['start']==0 else 3,['2506.00001']))
         self.assertFalse(ok)
         self.assertIn('changed',logs[0]['error'])
+
+
+class CommandLineRetrievalTests(unittest.TestCase):
+    def test_incomplete_query_keeps_only_validated_sibling(self):
+        import csv
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        import main
+
+        def fetch(_client, params):
+            query, off = params['search_query'], params['start']
+            if '202506010000 TO 202506022359' in query:
+                expected, id = 3, '2506.00001'
+            elif '202506010000 TO 202506012359' in query:
+                expected, id = 1, '2506.00001'
+            elif '202506020000 TO 202506022359' in query:
+                if off: raise TimeoutError("fixture timeout on second page")
+                expected, id = 2, '2506.00002'
+            else: raise AssertionError(query)
+            xml = f'''<feed xmlns="http://www.w3.org/2005/Atom"
+              xmlns:o="http://a9.com/-/spec/opensearch/1.1/">
+              <o:totalResults>{expected}</o:totalResults>
+              <entry><id>https://arxiv.org/abs/{id}</id><title>Paper {id}</title>
+              <published>2025-06-01T00:00:00Z</published></entry></feed>'''
+            return ET.fromstring(xml), 'fixture.xml', 'fixture-hash'
+        with TemporaryDirectory() as directory, patch.object(r,'PAGE',1), patch.object(r,'CAP',2), patch.object(r.Client,'fetch',fetch):
+            args=['main.py','--source','arxiv','--query','ti:RL','--arxiv-since','2025-06-01','--arxiv-cutoff','2025-06-02','--output-dir',directory]
+            with patch('sys.argv',args):
+                self.assertEqual(main.main(),1)
+            root=Path(directory)
+            for name in ('papers.csv','papers_dedup.csv'):
+                with (root/name).open() as f: rows=list(csv.DictReader(f))
+                self.assertEqual(len(rows),1)
+                self.assertTrue(rows[0]['url'].endswith('2506.00001'))
+                self.assertEqual(rows[0]['query_status'],'partial')
+            with (root/'search_log.csv').open() as f: log=list(csv.DictReader(f))
+            self.assertEqual((log[0]['retrieved_count'],log[0]['query_status']),('1','partial'))
+            shard_log=[json.loads(z) for z in (root/'arxiv-audit'/'queries.jsonl').read_text().splitlines()]
+            self.assertEqual([(e['status'],e['returned']) for e in shard_log],[('split',0),('complete',1),('failed',0)])
+
 if __name__=='__main__': unittest.main()
