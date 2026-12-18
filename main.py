@@ -4,7 +4,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from models.paper import Paper
-from survey_retrieval import IncompleteArxivSearch
+from survey_retrieval import IncompleteArxivSearch, export_unique_arxiv_ids
 from utils.duplicates import remove_duplicates_by_title
 
 
@@ -118,7 +118,12 @@ def main():
     args.output_dir.mkdir(parents=True, exist_ok=True)
     raw_path = args.output_dir / "papers.csv"
     save_to_csv(papers, raw_path, matches=matches)
-    remove_duplicates_by_title(raw_path, args.output_dir / "papers_dedup.csv")
+    dedup_path = args.output_dir / "papers_dedup.csv"
+    if set(args.source or []) == {"arxiv"}:
+        count = export_unique_arxiv_ids(raw_path, dedup_path)
+        print(f"Preserved {count} arXiv identities in {dedup_path}")
+    else:
+        remove_duplicates_by_title(raw_path, dedup_path)
     with (args.output_dir / "search_log.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=search_log[0].keys())
         writer.writeheader()

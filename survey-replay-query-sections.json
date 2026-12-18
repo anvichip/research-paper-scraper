@@ -1,0 +1,255 @@
+[
+  {
+    "query_id": "ARX01",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"RLHF\" OR abs:\"human feedback\" OR abs:\"language model alignment\")",
+    "original_sections": [
+      "foundations"
+    ]
+  },
+  {
+    "query_id": "ARX02",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"policy gradient\" OR abs:\"contextual bandit\" OR abs:\"credit assignment\" OR abs:\"KL regularization\")",
+    "original_sections": [
+      "foundations"
+    ]
+  },
+  {
+    "query_id": "ARX03",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"survey\" OR abs:\"taxonomy\" OR abs:\"systematic review\")",
+    "original_sections": [
+      "foundations"
+    ]
+  },
+  {
+    "query_id": "ARX04",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"verifiable rewards\" OR abs:\"RLVR\" OR abs:\"process reward model\" OR abs:\"rubrics as rewards\")",
+    "original_sections": [
+      "reward-and-optimization"
+    ]
+  },
+  {
+    "query_id": "ARX05",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"GRPO\" OR abs:\"DAPO\" OR abs:\"GSPO\" OR abs:\"direct preference optimization\" OR abs:\"on-policy distillation\")",
+    "original_sections": [
+      "reward-and-optimization"
+    ]
+  },
+  {
+    "query_id": "ARX06",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"agentic reinforcement learning\" OR abs:\"tool use\" OR abs:\"agent environments\")",
+    "original_sections": [
+      "reward-and-optimization"
+    ]
+  },
+  {
+    "query_id": "ARX07",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"reward hacking\" OR abs:\"specification gaming\" OR abs:\"reward overoptimization\")",
+    "original_sections": [
+      "failures-and-safety"
+    ]
+  },
+  {
+    "query_id": "ARX08",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"sycophancy\" OR abs:\"excessive refusal\" OR abs:\"chain-of-thought monitorability\")",
+    "original_sections": [
+      "failures-and-safety"
+    ]
+  },
+  {
+    "query_id": "ARX09",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"training instability\" OR abs:\"entropy collapse\" OR abs:\"long-horizon credit assignment\")",
+    "original_sections": [
+      "failures-and-safety"
+    ]
+  },
+  {
+    "query_id": "ARX10",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"scaling laws\" OR abs:\"training compute\" OR abs:\"curriculum\" OR abs:\"test-time scaling\")",
+    "original_sections": [
+      "scaling-and-systems"
+    ]
+  },
+  {
+    "query_id": "ARX11",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"asynchronous reinforcement learning\" OR abs:\"off-policy\" OR abs:\"importance sampling\" OR abs:\"rollout staleness\")",
+    "original_sections": [
+      "scaling-and-systems"
+    ]
+  },
+  {
+    "query_id": "ARX12",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"on-policy distillation\" OR abs:\"reasoning distillation\" OR abs:\"inference-time search\")",
+    "original_sections": [
+      "scaling-and-systems"
+    ]
+  },
+  {
+    "query_id": "ARX13",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"capability ceiling\" OR abs:\"reasoning capacity\" OR abs:\"prolonged reinforcement learning\")",
+    "original_sections": [
+      "capabilities-and-retention"
+    ]
+  },
+  {
+    "query_id": "ARX14",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"catastrophic forgetting\" OR abs:\"retention\" OR abs:\"entropy collapse\" OR abs:\"pass@k\")",
+    "original_sections": [
+      "capabilities-and-retention"
+    ]
+  },
+  {
+    "query_id": "ARX15",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"overthinking\" OR abs:\"reasoning length\" OR abs:\"calibration\" OR abs:\"abstention\")",
+    "original_sections": [
+      "capabilities-and-retention"
+    ]
+  },
+  {
+    "query_id": "ARX16",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"benchmark contamination\" OR abs:\"benchmark saturation\" OR abs:\"evaluation variance\")",
+    "original_sections": [
+      "evaluation-and-reproducibility"
+    ]
+  },
+  {
+    "query_id": "ARX17",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"reproducibility\" OR abs:\"base model sensitivity\" OR abs:\"spurious rewards\")",
+    "original_sections": [
+      "evaluation-and-reproducibility"
+    ]
+  },
+  {
+    "query_id": "ARX18",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"evaluation protocol\" OR abs:\"reporting standards\" OR abs:\"AIME\" OR abs:\"pass@k\")",
+    "original_sections": [
+      "evaluation-and-reproducibility"
+    ]
+  },
+  {
+    "query_id": "ARX19",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"out-of-distribution\" OR abs:\"generalization\" OR abs:\"cross-domain transfer\")",
+    "original_sections": [
+      "generalization-and-transfer"
+    ]
+  },
+  {
+    "query_id": "ARX20",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"supervised fine-tuning\" OR abs:\"OOD generalization\" OR abs:\"domain transfer\")",
+    "original_sections": [
+      "generalization-and-transfer"
+    ]
+  },
+  {
+    "query_id": "ARX21",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"distribution shift\" OR abs:\"multi-turn\" OR abs:\"long-horizon\" OR abs:\"tool generalization\")",
+    "original_sections": [
+      "generalization-and-transfer"
+    ]
+  },
+  {
+    "query_id": "ARX22",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"scalable oversight\" OR abs:\"continual reinforcement learning\" OR abs:\"exploration\")",
+    "original_sections": [
+      "open-problems"
+    ]
+  },
+  {
+    "query_id": "ARX23",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"veRL\" OR abs:\"OpenRLHF\" OR abs:\"agent benchmark\" OR abs:\"verifiable environment\")",
+    "original_sections": [
+      "open-problems"
+    ]
+  },
+  {
+    "query_id": "ARX24",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"asynchronous reinforcement learning\" OR abs:\"generative reward model\" OR abs:\"reward model calibration\")",
+    "original_sections": [
+      "open-problems"
+    ]
+  },
+  {
+    "query_id": "TAR01",
+    "query": "(ti:\"summarization\" OR abs:\"summarization\" OR ti:\"sentence compression\" OR abs:\"sentence compression\" OR ti:\"text generation\" OR abs:\"text generation\") AND (ti:\"reinforcement learning\" OR abs:\"reinforcement learning\") AND (ti:\"entailment\" OR abs:\"entailment\" OR ti:\"reward\" OR abs:\"reward\" OR ti:\"factual consistency\" OR abs:\"factual consistency\" OR ti:\"unlikelihood\" OR abs:\"unlikelihood\")",
+    "original_sections": []
+  },
+  {
+    "query_id": "TAR02",
+    "query": "(ti:\"machine translation\" OR abs:\"machine translation\" OR ti:\"entity translation\" OR abs:\"entity translation\" OR ti:\"multilingual translation\" OR abs:\"multilingual translation\") AND ((ti:\"reinforcement learning\" OR abs:\"reinforcement learning\") OR abs:\"GRPO\" OR ti:\"GRPO\") AND (ti:\"reward\" OR abs:\"reward\" OR ti:\"verification\" OR abs:\"verification\" OR ti:\"verifiable rewards\" OR abs:\"verifiable rewards\" OR ti:\"quality estimation\" OR abs:\"quality estimation\")",
+    "original_sections": []
+  },
+  {
+    "query_id": "TAR03",
+    "query": "(ti:\"table understanding\" OR abs:\"table understanding\" OR ti:\"table reasoning\" OR abs:\"table reasoning\" OR ti:\"chart reasoning\" OR abs:\"chart reasoning\" OR ti:\"table-to-latex\" OR abs:\"table-to-latex\") AND ((ti:\"reinforcement learning\" OR abs:\"reinforcement learning\") OR abs:\"GRPO\" OR ti:\"GRPO\") AND (ti:\"reward\" OR abs:\"reward\" OR ti:\"verifiable\" OR abs:\"verifiable\" OR ti:\"verification\" OR abs:\"verification\")",
+    "original_sections": []
+  },
+  {
+    "query_id": "PIL01",
+    "query": "(ti:\"text-to-sql\" OR abs:\"text-to-sql\") AND (ti:\"reinforcement learning\" OR abs:\"reinforcement learning\")",
+    "prior_collection": "pilot-five"
+  },
+  {
+    "query_id": "PIL02",
+    "query": "(ti:\"proof assistant\" OR abs:\"proof assistant\" OR ti:\"theorem proving\" OR abs:\"theorem proving\") AND (ti:\"reinforcement learning\" OR abs:\"reinforcement learning\")",
+    "prior_collection": "pilot-five"
+  },
+  {
+    "query_id": "PIL03",
+    "query": "(ti:\"compiler feedback\" OR abs:\"compiler feedback\" OR ti:\"unit test feedback\" OR abs:\"unit test feedback\") AND (ti:\"language model\" OR abs:\"language model\" OR ti:\"code generation\" OR abs:\"code generation\")",
+    "prior_collection": "pilot-five"
+  },
+  {
+    "query_id": "PIL04",
+    "query": "(ti:\"imperfect verifier\" OR abs:\"imperfect verifier\" OR ti:\"reward misspecification\" OR abs:\"reward misspecification\" OR ti:\"verifier errors\" OR abs:\"verifier errors\") AND (ti:\"verifiable rewards\" OR abs:\"verifiable rewards\" OR ti:\"RLVR\" OR abs:\"RLVR\")",
+    "prior_collection": "pilot-five"
+  },
+  {
+    "query_id": "PIL05",
+    "query": "(ti:\"instruction following\" OR abs:\"instruction following\") AND (ti:\"verification engineering\" OR abs:\"verification engineering\" OR ti:\"verifiable rewards\" OR abs:\"verifiable rewards\")",
+    "prior_collection": "pilot-five"
+  },
+  {
+    "query_id": "PIL06",
+    "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"reward hacking\" OR abs:\"specification gaming\" OR abs:\"reward overoptimization\")",
+    "prior_collection": "pilot-capped"
+  },
+  {
+    "query_id": "PIL07",
+    "query": "(ti:\"text-to-sql\" OR abs:\"text-to-sql\") AND (ti:\"reinforcement learning\" OR abs:\"reinforcement learning\")",
+    "prior_collection": "eight-family-pilot"
+  },
+  {
+    "query_id": "PIL08",
+    "query": "(ti:\"proof assistant\" OR abs:\"proof assistant\" OR ti:\"theorem proving\" OR abs:\"theorem proving\") AND (ti:\"reinforcement learning\" OR abs:\"reinforcement learning\")",
+    "prior_collection": "eight-family-pilot"
+  },
+  {
+    "query_id": "PIL09",
+    "query": "(ti:\"compiler feedback\" OR abs:\"compiler feedback\" OR ti:\"unit test feedback\" OR abs:\"unit test feedback\") AND (ti:\"language model\" OR abs:\"language model\" OR ti:\"code generation\" OR abs:\"code generation\")",
+    "prior_collection": "eight-family-pilot"
+  },
+  {
+    "query_id": "PIL10",
+    "query": "(ti:\"imperfect verifier\" OR abs:\"imperfect verifier\" OR ti:\"reward misspecification\" OR abs:\"reward misspecification\" OR ti:\"verifier errors\" OR abs:\"verifier errors\") AND (ti:\"verifiable rewards\" OR abs:\"verifiable rewards\" OR ti:\"RLVR\" OR abs:\"RLVR\")",
+    "prior_collection": "eight-family-pilot"
+  },
+  {
+    "query_id": "PIL11",
+    "query": "(ti:\"instruction following\" OR abs:\"instruction following\") AND (ti:\"verification engineering\" OR abs:\"verification engineering\" OR ti:\"verifiable rewards\" OR abs:\"verifiable rewards\")",
+    "prior_collection": "eight-family-pilot"
+  },
+  {
+    "query_id": "PIL12",
+    "query": "(ti:\"tool use\" OR abs:\"tool use\" OR ti:\"interactive environments\" OR abs:\"interactive environments\" OR ti:\"web agents\" OR abs:\"web agents\" OR ti:\"device control\" OR abs:\"device control\" OR ti:\"multi-turn RL\" OR abs:\"multi-turn RL\") AND (ti:\"reinforcement learning\" OR abs:\"reinforcement learning\") AND (ti:\"language model\" OR abs:\"language model\" OR ti:\"language models\" OR abs:\"language models\" OR ti:\"LLM\" OR abs:\"LLM\" OR ti:\"code generation\" OR abs:\"code generation\")",
+    "prior_collection": "eight-family-pilot"
+  },
+  {
+    "query_id": "PIL13",
+    "query": "(ti:\"process reward\" OR abs:\"process reward\" OR ti:\"process supervision\" OR abs:\"process supervision\" OR ti:\"outcome-based feedback\" OR abs:\"outcome-based feedback\" OR ti:\"credit assignment\" OR abs:\"credit assignment\") AND (ti:\"reinforcement learning\" OR abs:\"reinforcement learning\") AND (ti:\"language model\" OR abs:\"language model\" OR ti:\"language models\" OR abs:\"language models\" OR ti:\"LLM\" OR abs:\"LLM\" OR ti:\"code generation\" OR abs:\"code generation\")",
+    "prior_collection": "eight-family-pilot"
+  },
+  {
+    "query_id": "PIL14",
+    "query": "(ti:\"execution feedback\" OR abs:\"execution feedback\" OR ti:\"code generation\" OR abs:\"code generation\" OR ti:\"query rewriting\" OR abs:\"query rewriting\" OR ti:\"search engine\" OR abs:\"search engine\") AND (ti:\"reinforcement learning\" OR abs:\"reinforcement learning\") AND (ti:\"language model\" OR abs:\"language model\" OR ti:\"language models\" OR abs:\"language models\" OR ti:\"LLM\" OR abs:\"LLM\" OR ti:\"code generation\" OR abs:\"code generation\")",
+    "prior_collection": "eight-family-pilot"
+  }
+]

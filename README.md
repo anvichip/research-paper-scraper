@@ -182,3 +182,54 @@ The [year distribution](survey-year-distribution.csv) uses stored metadata years
 The [50-row rejection audit](survey-rejection-spot-check.csv) covers only explicit Sol exclusions:
 47 remain exclusions, three are optional comparison/background, no clear core misses in this sample.
 The [known-ID backfill](survey-known-id-supplement.csv) is separate from organic search coverage.
+
+
+## Expanded retrieval audit (December 19, 2026)
+
+Of **24 historical arXiv query families** planned through November 30, 2026, **18 completed**.
+A network access restriction interrupted one family and left five unstarted. We recovered
+**14,050** query-match rows from **25 validated date windows** in the
+saved Atom responses, including **3,635** hits from the interrupted family's completed windows.
+These rows represent **8,412**
+distinct versionless arXiv IDs, not a count of included studies. All three new targeted queries completed
+separately and added **387** query-match rows.
+
+| Evidence set | Earlier search | With historical replay and bounded indexes | After three targeted queries | Exact-ID backfill |
+| --- | ---: | ---: | ---: | --- |
+| Gemini Deep Research topical benchmark | 32/37 | 35/37 | 35/37 | 37/37 available after backfill |
+| Independent holdout (controls excluded) | 5/18 | 8/18 | 14/18 | Not used |
+
+The earlier 32/37 includes the integrated eight-query arXiv replay and supersedes the
+historical 25/37 pilot result above. The Gemini benchmark was already known when we improved
+the search. The 18 holdout candidates and three controls were fixed before looking up
+their matches. Neither benchmark estimates overall literature recall. The three new search
+families for early text-generation rewards, translation, and structured multimodal work
+were chosen after inspecting the holdout's misses, so the improvement from
+8/18 to 14/18 is a diagnostic, not a new blind test. An exact-ID hit is an availability
+check, not evidence that keyword search would discover the paper.
+
+The bounded replay also used **24 OpenAlex queries** (two complete, 22 saved usable first pages
+but their continuation returned HTTP 401) and **23 Crossref queries** (up to 35 matches each,
+by design), yielding **3,137** overlapping provider rows. It did not exhaust
+DBLP, publisher indexes, venue archives, or citation chains.
+
+**Parser check:** Compared 14,437 validated entries from 166 checksum-verified Atom response pages with the raw CSV. The audit found 0 Atom/query discrepancies missing from raw output, 0 raw/query discrepancies not backed by validated entries, and 0 complete-window count mismatches. Reapplying the old title-only deduplication would have hidden 5 versionless arXiv IDs across the runs. The arXiv-only export now deduplicates by versionless arXiv ID, not title. Regenerating the output from the saved raw CSV preserved those IDs. Distinct IDs are not necessarily distinct works; resolve aliases when screening. The [offline audit script](survey-audit-atom-export.py)
+uses the retained captures and reports provider response, raw CSV, and title-dedup differences
+separately. This validates the export against the pages returned, not the completeness of the
+provider's query results.
+
+- [Gemini paper-level comparison](survey-gemini-final-comparison.csv)
+  and [independent holdout](survey-retrieval-holdout.csv): primary source links,
+  which stage retrieved each paper, and which ones are search gaps.
+- [Audit summary](survey-retrieval-summary.json), [query and date-window logs](survey-replay-query-log.jsonl),
+  and [historical query-to-section map](survey-replay-query-sections.json).
+- [Metadata-only replay index](survey-replay-paper-index.csv.gz): unzip and join on
+  `record_reference` for the new runs and the earlier arXiv pilots. References use CSV record numbers (header = 1);
+  references to the pinned corpus and eight topic exports still point to their original CSVs.
+- A retrieval hit is not an inclusion decision. The original 261 remains frozen.
+  The [311-row review worklist](survey-review-worklist.csv) is the next full-text review input,
+  not a claim that the whole field is covered. For a further search pass, prioritize missing
+  topics in the holdout, independent proceedings and citation searches, then benchmark on a
+  new untouched set before another broad filter. For a repeat, use the exact query
+  text from the map, rerun the partial family and five `not_run` families in a fresh
+  directory with the same date limits. Keep new tuning on a separate run and test on a new holdout.

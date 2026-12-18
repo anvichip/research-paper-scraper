@@ -1,0 +1,157 @@
+{
+  "holdout": {
+    "historical_exports_matches": 4,
+    "previous_arxiv_pilots_matches": 2,
+    "historical_arxiv_replay_matches": 6,
+    "openalex_crossref_replay_matches": 3,
+    "union": 8,
+    "previous_search_union": 5,
+    "candidate_n": 18,
+    "control_n": 3,
+    "after_post_diagnostic_search": 14,
+    "still_missing_titles": [
+      "ReGen: Reinforcement Learning for Text and Knowledge Base Generation using Pretrained Language Models",
+      "Using Question Answering Rewards to Improve Abstractive Summarization",
+      "Efficient Unsupervised Sentence Compression by Fine-tuning Transformers with Reinforcement Learning",
+      "Anchored Reasoning on Tables: Bridging the Verifiability Gap in Multimodal Reinforcement Learning"
+    ],
+    "already_on_review_worklist": 1,
+    "frozen_input_sha256": "af696c6f22abab2a3d5c371e4a4846a7bfefe34550410caea35137411fb7c90e"
+  },
+  "gemini_topical": 37,
+  "gemini_found_by_search": 35,
+  "gemini_available_after_exact_id_supplement": 37,
+  "gemini_remaining_without_seed": [
+    "2504.08600",
+    "2211.14275"
+  ],
+  "gemini_previous_replay": 32,
+  "gemini_after_post_diagnostic_search": 35,
+  "gemini_still_missing_by_search": [
+    "2504.08600",
+    "2211.14275"
+  ],
+  "supplement_rows": 50,
+  "search_runs": {
+    "arxiv-historical-query-replay": {
+      "expected_query_count": 24,
+      "window_or_query_status_counts": {
+        "arxiv:complete": 25,
+        "arxiv:split": 8
+      },
+      "query_count": 24,
+      "failed_queries": [
+        {
+          "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"out-of-distribution\" OR abs:\"generalization\" OR abs:\"cross-domain transfer\")",
+          "retrieved_count": "3635",
+          "query_status": "partial",
+          "error": "run interrupted by network access restriction"
+        },
+        {
+          "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"supervised fine-tuning\" OR abs:\"OOD generalization\" OR abs:\"domain transfer\")",
+          "retrieved_count": "0",
+          "query_status": "not_run",
+          "error": "query not started before interruption"
+        },
+        {
+          "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"distribution shift\" OR abs:\"multi-turn\" OR abs:\"long-horizon\" OR abs:\"tool generalization\")",
+          "retrieved_count": "0",
+          "query_status": "not_run",
+          "error": "query not started before interruption"
+        },
+        {
+          "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"scalable oversight\" OR abs:\"continual reinforcement learning\" OR abs:\"exploration\")",
+          "retrieved_count": "0",
+          "query_status": "not_run",
+          "error": "query not started before interruption"
+        },
+        {
+          "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"veRL\" OR abs:\"OpenRLHF\" OR abs:\"agent benchmark\" OR abs:\"verifiable environment\")",
+          "retrieved_count": "0",
+          "query_status": "not_run",
+          "error": "query not started before interruption"
+        },
+        {
+          "query": "(abs:\"large language model\" OR abs:\"language models\" OR abs:\"LLM\") AND (abs:\"reinforcement learning\" OR abs:\"RLHF\" OR abs:\"RLVR\" OR abs:\"post-training\") AND (abs:\"asynchronous reinforcement learning\" OR abs:\"generative reward model\" OR abs:\"reward model calibration\")",
+          "retrieved_count": "0",
+          "query_status": "not_run",
+          "error": "query not started before interruption"
+        }
+      ],
+      "raw_row_count": 14050,
+      "dedup_export_row_count": 8412,
+      "plan_has_status_for_each_query": true,
+      "top_level_status_counts": {
+        "complete": 18,
+        "partial": 1,
+        "not_run": 5
+      }
+    },
+    "arxiv-targeted-after-holdout": {
+      "expected_query_count": 3,
+      "window_or_query_status_counts": {
+        "arxiv:complete": 3
+      },
+      "query_count": 3,
+      "failed_queries": [],
+      "raw_row_count": 387,
+      "dedup_export_row_count": 379,
+      "plan_has_status_for_each_query": true,
+      "top_level_status_counts": {
+        "complete": 3
+      }
+    },
+    "bounded-index-replay": {
+      "expected_query_count": 47,
+      "window_or_query_status_counts": {
+        "crossref:bounded": 23,
+        "openalex:complete": 2,
+        "openalex:partial_error": 22
+      },
+      "query_count": 47,
+      "raw_row_count": 3137,
+      "plan_has_status_for_each_query": true
+    }
+  },
+  "arxiv_parser_integrity": {
+    "original-family-arxiv-replay": {
+      "atom_pages_checked": 161,
+      "validated_atom_entry_count": 14050,
+      "raw_export_entry_count": 14050,
+      "raw_export_unique_work_ids": 8412,
+      "dedup_export_unique_work_ids": 8412,
+      "bad_validated_window_counts": [],
+      "validated_atom_but_not_raw_export": [],
+      "raw_export_but_not_validated_atom": [],
+      "raw_export_ids_missing_from_title_dedup": [],
+      "ids_seen_only_in_nonfinal_windows_in_their_query": [],
+      "legacy_title_dedup_would_hide_modern_arxiv_ids": [
+        "2412.14308",
+        "2505.17997",
+        "2506.03197",
+        "2510.15716",
+        "2608.10954"
+      ],
+      "id_based_regenerated_rows": 8412,
+      "id_based_regenerated_missing_modern_arxiv_ids": []
+    },
+    "targeted-after-holdout": {
+      "atom_pages_checked": 5,
+      "validated_atom_entry_count": 387,
+      "raw_export_entry_count": 387,
+      "raw_export_unique_work_ids": 379,
+      "dedup_export_unique_work_ids": 379,
+      "bad_validated_window_counts": [],
+      "validated_atom_but_not_raw_export": [],
+      "raw_export_but_not_validated_atom": [],
+      "raw_export_ids_missing_from_title_dedup": [],
+      "ids_seen_only_in_nonfinal_windows_in_their_query": [],
+      "legacy_title_dedup_would_hide_modern_arxiv_ids": [],
+      "id_based_regenerated_rows": 379,
+      "id_based_regenerated_missing_modern_arxiv_ids": []
+    }
+  },
+  "new_arxiv_query_match_rows": 14050,
+  "new_other_query_match_rows": 3137,
+  "post_diagnostic_arxiv_query_match_rows": 387
+}

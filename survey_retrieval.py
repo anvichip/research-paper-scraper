@@ -4,11 +4,12 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
@@ -154,6 +155,33 @@ SURVEY_QUERIES = (
 
 )
 
+def export_unique_arxiv_ids(input_csv, output_csv):
+    """Keep distinct arXiv IDs even if titles collide; coalesce only their versions."""
+    ids = {}
+    with Path(input_csv).open(encoding="utf-8", newline="") as source:
+        reader = csv.DictReader(source)
+        for index, row in enumerate(reader):
+            parsed = urlsplit(row["url"])
+            ident = parsed.path.removeprefix("/abs/")
+            known = parsed.hostname in {"arxiv.org", "www.arxiv.org", "export.arxiv.org"} and parsed.path.startswith("/abs/") and bool(ident)
+            if known:
+                match = re.search(r"v([0-9]+)$", ident)
+                version = int(match[1]) if match else 0
+                key = ("arxiv", ident[:match.start()] if match else ident)
+            else:
+                # Preserve malformed/unidentified rows rather than guessing an identity.
+                version, key = 0, ("unidentified", index)
+            priority = (row.get("query_status") == "complete", version)
+            if key not in ids or priority > ids[key][0]:
+                ids[key] = (priority, row)
+        fields = reader.fieldnames
+    with Path(output_csv).open("w", encoding="utf-8", newline="") as target:
+        writer = csv.DictWriter(target, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(row for _, row in ids.values())
+    return len(ids)
+
+
 class IncompleteArxivSearch(RuntimeError):
     """Carries rows from fully validated sibling windows of a failed query."""
     def __init__(self, papers):
@@ -177,7 +205,6 @@ class PaginatedArxivScraper:
         self.client = Client(self.raw)
 
     def search(self, query):
-        import re
         from models.paper import Paper
         first, last = self.since, self.cutoff or datetime.now(timezone.utc).date()
         # The previously documented form specifies complete UTC days.

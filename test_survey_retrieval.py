@@ -96,4 +96,29 @@ class CommandLineRetrievalTests(unittest.TestCase):
             shard_log=[json.loads(z) for z in (root/'arxiv-audit'/'queries.jsonl').read_text().splitlines()]
             self.assertEqual([(e['status'],e['returned']) for e in shard_log],[('split',0),('complete',1),('failed',0)])
 
+class ExportIdentityTests(unittest.TestCase):
+    def test_same_title_distinct_ids_are_not_merged(self):
+        import csv
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as directory:
+            source = Path(directory) / "papers.csv"
+            target = Path(directory) / "dedup.csv"
+            source.write_text(
+                "title,url,query_status\n"
+                "Same title,http://arxiv.org/abs/2506.00001v1,partial\n"
+                "Same title,https://arxiv.org/abs/2506.00002v1,complete\n"
+                "Updated title,https://arxiv.org/abs/2506.00001v2,complete\n"
+                "Later draft,https://arxiv.org/abs/2506.00001v3,partial\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(r.export_unique_arxiv_ids(source, target), 2)
+            with target.open() as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual(
+                [(row["title"], row["url"].rsplit("/", 1)[-1]) for row in rows],
+                [("Updated title", "2506.00001v2"), ("Same title", "2506.00002v1")],
+            )
+
+
 if __name__=='__main__': unittest.main()
