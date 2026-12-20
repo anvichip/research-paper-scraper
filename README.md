@@ -45,9 +45,14 @@ so use separate output directories for searches that use different syntax.
   count, and any exception surfaced by the adapter. The command exits with
   status 1 if a search raises an exception, while saving successful results.
 
-The arXiv adapter returns up to 200 records per query and DBLP requests up to
-100. Split broad searches into narrower queries and record caps when reporting
-coverage. The example filters arXiv submissions through November 30, 2026 UTC.
+The arXiv adapter returns up to 200 records per query by default. Use
+`--arxiv-limit 50 --arxiv-yearly` to split a query's `submittedDate` range into
+calendar-year requests, each capped at 50 results. The search log records each
+year-specific query and marks queries that reach the cap; a capped year may
+still have additional matches. arXiv requests are spaced five seconds apart to
+reduce rate-limit responses. Set `--arxiv-timeout` to bound each HTTP request
+(default 30 seconds). DBLP requests up to 100 records. The example filters
+arXiv submissions through November 30, 2026 UTC.
 DBLP returns year-level metadata here, so verify dates for cutoff-year records
 during screening. Review duplicate versions and venue eligibility manually
 before counting included studies. The Google Scholar and ResearchGate adapters
@@ -105,3 +110,26 @@ and [PRISMA-S](https://doi.org/10.1186/s13643-020-01542-z).
 | [ASReview](https://github.com/asreview/asreview) | Active-learning prioritization for title and abstract screening once the candidate CSV has been collected. |
 
 Provider documentation for this adapter is in the [OpenAlex API reference](https://help.openalex.org/api/llm-quick-reference/).
+
+### LLM-assisted screening
+
+To screen the combined deduplicated list for papers directly relevant to
+reinforcement learning for LLMs, set an Anthropic API key and run:
+
+```bash
+export ANTHROPIC_API_KEY="your-api-key"
+python filter_relevant_papers.py
+```
+
+The script reads `survey-search/all_categories_dedup.csv` and writes
+`survey-search/all_categories_relevant.csv`. It uses Claude Haiku 5.5 for
+cost-efficient classification in batches of 30, preserves the source columns,
+and adds a `relevance_reason` column. A processing log is written to
+`survey-search/all_categories_relevant.log` by default; it records run settings,
+batch progress, retries, and failures. Set `--log` to choose another path.
+The API key is read from the environment; it is never stored in the repository.
+HTTPS certificate verification uses the installed `certifi` CA bundle; set
+`SSL_CERT_FILE` if your network requires a custom trusted CA bundle.
+Override the input, output, or model with `--input`, `--output`, or `--model`.
+Model screening is a triage aid, not a substitute for manual eligibility and
+version checks.
