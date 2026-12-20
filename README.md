@@ -142,17 +142,19 @@ To map those selected papers to the survey-outline sections in the current
 skeleton, run the second-stage filter:
 
 ```bash
-python filter_survey_skeleton.py
+python filter_survey_skeleton.py --batch-size 20 --max-per-batch 4
 ```
 
 It reads `survey-search/all_categories_relevant.csv` and writes
 `survey-search/skeleton_relevant_papers.csv`. By default it keeps at most the
-four highest-fit papers from each 20-paper API request batch. With 84 batches,
-that produces no more than 336 papers. Change the per-batch cap with
-`--max-per-batch`. The output adds `skeleton_fit_score`, `skeleton_sections`
-(section codes), and `skeleton_section_reasons` (JSON section-by-section
-justifications). Completed batches are checkpointed and resumed automatically
-after failures. Use `--input`, `--output`, `--model`, `--batch-size`,
-`--max-per-batch`, or `--log` to override defaults. This is a section-mapping
-aid; review each match against the paper itself before citing or including it
-in the survey.
+four highest-fit papers from each 20-paper API request batch. It still screens
+every input paper; the cap limits the saved output, not the number of papers
+sent for screening. With 1,665 papers, the default 84 batches yield no more
+than 336 saved papers. `skeleton_fit_score` is the model's 0–5 fit rating, not
+a probability; ties are broken by the number of matched sections and then by
+input order. The output also adds `skeleton_sections` (section codes) and
+`skeleton_section_reasons` (JSON section-by-section justifications). Completed
+batches are checkpointed and resumed automatically after failures. Use
+`--input`, `--output`, `--model`, `--batch-size`, `--max-per-batch`, or `--log`
+to override defaults. This is a section-mapping aid; review each match against
+the paper itself before citing or including it in the survey.
