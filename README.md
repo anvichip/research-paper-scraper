@@ -131,5 +131,9 @@ The API key is read from the environment; it is never stored in the repository.
 HTTPS certificate verification uses the installed `certifi` CA bundle; set
 `SSL_CERT_FILE` if your network requires a custom trusted CA bundle.
 Override the input, output, or model with `--input`, `--output`, or `--model`.
-Model screening is a triage aid, not a substitute for manual eligibility and
-version checks.
+Structured JSON output is requested from the API; if a response still cannot be
+validated, the script retries that batch as smaller batches. Completed batches
+are checkpointed in `survey-search/all_categories_relevant.progress.json` and
+resumed automatically after a failed run, provided the input, model, and
+screening prompt still match. Model screening is a triage aid, not a substitute
+for manual eligibility and version checks.

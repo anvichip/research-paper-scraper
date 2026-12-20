@@ -1,0 +1,92 @@
+2026-12-20 18:19:10,107 INFO Starting paper screening: input=survey-search/all_categories_dedup.csv output=survey-search/all_categories_relevant.csv model=claude-haiku-5-5 batch_size=30
+2026-12-20 18:19:10,142 INFO Loaded 2664 papers from survey-search/all_categories_dedup.csv
+2026-12-20 18:19:10,145 INFO Resuming from progress: 330 of 2664 papers already classified
+2026-12-20 18:19:17,673 INFO Classified batch 12/89: 30 papers; 360 of 2664 classified
+2026-12-20 18:19:33,490 INFO Classified batch 13/89: 30 papers; 390 of 2664 classified
+2026-12-20 18:19:42,005 INFO Classified batch 14/89: 30 papers; 420 of 2664 classified
+2026-12-20 18:19:49,739 INFO Classified batch 15/89: 30 papers; 450 of 2664 classified
+2026-12-20 18:19:57,014 INFO Classified batch 16/89: 30 papers; 480 of 2664 classified
+2026-12-20 18:20:05,019 INFO Classified batch 17/89: 30 papers; 510 of 2664 classified
+2026-12-20 18:20:15,945 INFO Classified batch 18/89: 30 papers; 540 of 2664 classified
+2026-12-20 18:20:23,461 INFO Classified batch 19/89: 30 papers; 570 of 2664 classified
+2026-12-20 18:20:30,368 INFO Classified batch 20/89: 30 papers; 600 of 2664 classified
+2026-12-20 18:20:37,587 INFO Classified batch 21/89: 30 papers; 630 of 2664 classified
+2026-12-20 18:20:44,298 INFO Classified batch 22/89: 30 papers; 660 of 2664 classified
+2026-12-20 18:20:50,661 INFO Classified batch 23/89: 30 papers; 690 of 2664 classified
+2026-12-20 18:20:56,846 INFO Classified batch 24/89: 30 papers; 720 of 2664 classified
+2026-12-20 18:21:03,622 INFO Classified batch 25/89: 30 papers; 750 of 2664 classified
+2026-12-20 18:21:10,896 INFO Classified batch 26/89: 30 papers; 780 of 2664 classified
+2026-12-20 18:21:17,807 INFO Classified batch 27/89: 30 papers; 810 of 2664 classified
+2026-12-20 18:21:24,604 INFO Classified batch 28/89: 30 papers; 840 of 2664 classified
+2026-12-20 18:21:31,287 INFO Classified batch 29/89: 30 papers; 870 of 2664 classified
+2026-12-20 18:21:38,870 INFO Classified batch 30/89: 30 papers; 900 of 2664 classified
+2026-12-20 18:21:45,666 INFO Classified batch 31/89: 30 papers; 930 of 2664 classified
+2026-12-20 18:21:52,283 INFO Classified batch 32/89: 30 papers; 960 of 2664 classified
+2026-12-20 18:21:58,620 INFO Classified batch 33/89: 30 papers; 990 of 2664 classified
+2026-12-20 18:22:12,098 INFO Classified batch 34/89: 30 papers; 1020 of 2664 classified
+2026-12-20 18:22:19,406 INFO Classified batch 35/89: 30 papers; 1050 of 2664 classified
+2026-12-20 18:22:26,178 INFO Classified batch 36/89: 30 papers; 1080 of 2664 classified
+2026-12-20 18:22:32,989 INFO Classified batch 37/89: 30 papers; 1110 of 2664 classified
+2026-12-20 18:22:39,518 INFO Classified batch 38/89: 30 papers; 1140 of 2664 classified
+2026-12-20 18:22:46,425 INFO Classified batch 39/89: 30 papers; 1170 of 2664 classified
+2026-12-20 18:23:01,477 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 18:23:09,190 INFO Classified batch 40/89: 30 papers; 1200 of 2664 classified
+2026-12-20 18:23:16,555 INFO Classified batch 41/89: 30 papers; 1230 of 2664 classified
+2026-12-20 18:23:23,305 INFO Classified batch 42/89: 30 papers; 1260 of 2664 classified
+2026-12-20 18:23:30,525 INFO Classified batch 43/89: 30 papers; 1290 of 2664 classified
+2026-12-20 18:23:37,371 INFO Classified batch 44/89: 30 papers; 1320 of 2664 classified
+2026-12-20 18:23:52,453 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 18:24:00,272 INFO Classified batch 45/89: 30 papers; 1350 of 2664 classified
+2026-12-20 18:24:07,340 INFO Classified batch 46/89: 30 papers; 1380 of 2664 classified
+2026-12-20 18:24:17,954 INFO Classified batch 47/89: 30 papers; 1410 of 2664 classified
+2026-12-20 18:24:24,843 INFO Classified batch 48/89: 30 papers; 1440 of 2664 classified
+2026-12-20 18:24:31,256 INFO Classified batch 49/89: 30 papers; 1470 of 2664 classified
+2026-12-20 18:24:46,321 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 18:24:55,691 INFO Classified batch 50/89: 30 papers; 1500 of 2664 classified
+2026-12-20 18:25:02,030 INFO Classified batch 51/89: 30 papers; 1530 of 2664 classified
+2026-12-20 18:25:18,098 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-20 18:25:26,482 INFO Classified batch 52/89: 30 papers; 1560 of 2664 classified
+2026-12-20 18:25:41,538 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 18:25:50,667 INFO Classified batch 53/89: 30 papers; 1590 of 2664 classified
+2026-12-20 18:26:03,431 INFO Classified batch 54/89: 30 papers; 1620 of 2664 classified
+2026-12-20 18:26:11,421 INFO Classified batch 55/89: 30 papers; 1650 of 2664 classified
+2026-12-20 18:26:19,216 INFO Classified batch 56/89: 30 papers; 1680 of 2664 classified
+2026-12-20 18:26:26,096 INFO Classified batch 57/89: 30 papers; 1710 of 2664 classified
+2026-12-20 18:26:35,960 INFO Classified batch 58/89: 30 papers; 1740 of 2664 classified
+2026-12-20 18:26:43,931 INFO Classified batch 59/89: 30 papers; 1770 of 2664 classified
+2026-12-20 18:26:50,813 INFO Classified batch 60/89: 30 papers; 1800 of 2664 classified
+2026-12-20 18:27:07,546 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 18:27:15,716 INFO Classified batch 61/89: 30 papers; 1830 of 2664 classified
+2026-12-20 18:27:28,791 INFO Classified batch 62/89: 30 papers; 1860 of 2664 classified
+2026-12-20 18:27:37,237 INFO Classified batch 63/89: 30 papers; 1890 of 2664 classified
+2026-12-20 18:27:51,632 INFO Classified batch 64/89: 30 papers; 1920 of 2664 classified
+2026-12-20 18:27:58,258 INFO Classified batch 65/89: 30 papers; 1950 of 2664 classified
+2026-12-20 18:28:13,545 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 18:28:26,878 INFO Classified batch 66/89: 30 papers; 1980 of 2664 classified
+2026-12-20 18:28:34,590 INFO Classified batch 67/89: 30 papers; 2010 of 2664 classified
+2026-12-20 18:28:42,035 INFO Classified batch 68/89: 30 papers; 2040 of 2664 classified
+2026-12-20 18:29:07,310 INFO Classified batch 69/89: 30 papers; 2070 of 2664 classified
+2026-12-20 18:29:15,577 INFO Classified batch 70/89: 30 papers; 2100 of 2664 classified
+2026-12-20 18:29:23,646 INFO Classified batch 71/89: 30 papers; 2130 of 2664 classified
+2026-12-20 18:29:38,412 INFO Classified batch 72/89: 30 papers; 2160 of 2664 classified
+2026-12-20 18:29:45,874 INFO Classified batch 73/89: 30 papers; 2190 of 2664 classified
+2026-12-20 18:30:02,011 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 18:30:09,972 INFO Classified batch 74/89: 30 papers; 2220 of 2664 classified
+2026-12-20 18:30:23,943 INFO Classified batch 75/89: 30 papers; 2250 of 2664 classified
+2026-12-20 18:30:31,281 INFO Classified batch 76/89: 30 papers; 2280 of 2664 classified
+2026-12-20 18:30:38,001 INFO Classified batch 77/89: 30 papers; 2310 of 2664 classified
+2026-12-20 18:30:44,490 INFO Classified batch 78/89: 30 papers; 2340 of 2664 classified
+2026-12-20 18:30:51,496 INFO Classified batch 79/89: 30 papers; 2370 of 2664 classified
+2026-12-20 18:30:57,965 INFO Classified batch 80/89: 30 papers; 2400 of 2664 classified
+2026-12-20 18:31:04,704 INFO Classified batch 81/89: 30 papers; 2430 of 2664 classified
+2026-12-20 18:31:19,629 INFO Classified batch 82/89: 30 papers; 2460 of 2664 classified
+2026-12-20 18:31:27,122 INFO Classified batch 83/89: 30 papers; 2490 of 2664 classified
+2026-12-20 18:31:34,545 INFO Classified batch 84/89: 30 papers; 2520 of 2664 classified
+2026-12-20 18:31:41,373 INFO Classified batch 85/89: 30 papers; 2550 of 2664 classified
+2026-12-20 18:31:48,151 INFO Classified batch 86/89: 30 papers; 2580 of 2664 classified
+2026-12-20 18:31:55,589 INFO Classified batch 87/89: 30 papers; 2610 of 2664 classified
+2026-12-20 18:32:05,996 INFO Classified batch 88/89: 30 papers; 2640 of 2664 classified
+2026-12-20 18:32:12,330 INFO Classified batch 89/89: 24 papers; 2664 of 2664 classified
+2026-12-20 18:32:12,381 INFO Screening complete: kept 1665 of 2664 papers; output saved to survey-search/all_categories_relevant.csv
+2026-12-20 18:32:12,383 INFO Kept 1665 of 2664 papers in survey-search/all_categories_relevant.csv
+2026-12-20 18:32:12,383 INFO Processing log saved to survey-search/all_categories_relevant.log
