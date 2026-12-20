@@ -209,7 +209,18 @@ def configure_logging(log_path):
     LOGGER.addHandler(console_handler)
 
 
-def call_messages_api(api_key, model, papers, *, max_tokens, timeout, retries):
+def call_messages_api(
+    api_key,
+    model,
+    papers,
+    *,
+    max_tokens,
+    timeout,
+    retries,
+    system_prompt=SYSTEM_PROMPT,
+    response_schema=RESPONSE_SCHEMA,
+    response_parser=parse_classification_response,
+):
     request_papers = [
         {
             "id": paper["id"],
@@ -222,7 +233,7 @@ def call_messages_api(api_key, model, papers, *, max_tokens, timeout, retries):
     body = json.dumps({
         "model": model,
         "max_tokens": max_tokens,
-        "system": SYSTEM_PROMPT,
+        "system": system_prompt,
         "messages": [{
             "role": "user",
             "content": json.dumps(request_papers, ensure_ascii=False),
@@ -230,7 +241,7 @@ def call_messages_api(api_key, model, papers, *, max_tokens, timeout, retries):
         "output_config": {
             "format": {
                 "type": "json_schema",
-                "schema": RESPONSE_SCHEMA,
+                "schema": response_schema,
             },
         },
     }).encode("utf-8")
@@ -317,7 +328,7 @@ def call_messages_api(api_key, model, papers, *, max_tokens, timeout, retries):
     ]
     if not text_blocks:
         raise ValueError("Anthropic API response did not contain a text result")
-    return parse_classification_response(
+    return response_parser(
         "".join(text_blocks),
         [paper["id"] for paper in papers],
     )
@@ -331,6 +342,9 @@ def classify_batch_with_fallback(
     max_tokens,
     timeout,
     retries,
+    system_prompt=SYSTEM_PROMPT,
+    response_schema=RESPONSE_SCHEMA,
+    response_parser=parse_classification_response,
 ):
     try:
         return call_messages_api(
@@ -340,6 +354,9 @@ def classify_batch_with_fallback(
             max_tokens=max_tokens,
             timeout=timeout,
             retries=retries,
+            system_prompt=system_prompt,
+            response_schema=response_schema,
+            response_parser=response_parser,
         )
     except ValueError as exc:
         if len(papers) == 1:
@@ -360,6 +377,9 @@ def classify_batch_with_fallback(
             max_tokens=max_tokens,
             timeout=timeout,
             retries=retries,
+            system_prompt=system_prompt,
+            response_schema=response_schema,
+            response_parser=response_parser,
         )
         right = classify_batch_with_fallback(
             api_key,
@@ -368,6 +388,9 @@ def classify_batch_with_fallback(
             max_tokens=max_tokens,
             timeout=timeout,
             retries=retries,
+            system_prompt=system_prompt,
+            response_schema=response_schema,
+            response_parser=response_parser,
         )
         return {**left, **right}
 
