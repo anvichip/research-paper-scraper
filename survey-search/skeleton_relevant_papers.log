@@ -1,0 +1,106 @@
+2026-12-20 20:05:49,593 INFO Starting outline screening: input=survey-search/all_categories_relevant.csv output=survey-search/skeleton_relevant_papers.csv model=claude-haiku-5-5 batch_size=20
+2026-12-20 20:05:49,614 INFO Loaded 1665 candidate papers from survey-search/all_categories_relevant.csv
+2026-12-20 20:06:04,134 INFO Screened batch 1/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:06:19,728 INFO Screened batch 2/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:06:33,014 INFO Screened batch 3/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:06:47,263 INFO Screened batch 4/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:07:00,313 INFO Screened batch 5/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:07:15,495 INFO Screened batch 6/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:07:29,471 INFO Screened batch 7/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:07:42,049 INFO Screened batch 8/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:07:54,982 INFO Screened batch 9/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:08:10,566 INFO Screened batch 10/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:08:25,042 INFO Screened batch 11/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:08:37,275 INFO Screened batch 12/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:08:52,248 INFO Screened batch 13/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:09:07,298 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 20:09:21,971 INFO Screened batch 14/84: 20 papers; 19 match the outline; keeping up to 4
+2026-12-20 20:09:35,487 INFO Screened batch 15/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:09:52,099 INFO Screened batch 16/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:10:05,808 INFO Screened batch 17/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:10:21,855 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:10:42,245 INFO Screened batch 18/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:10:55,416 INFO Screened batch 19/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:11:08,559 INFO Screened batch 20/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:11:23,040 INFO Screened batch 21/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:11:37,284 INFO Screened batch 22/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:11:50,294 INFO Screened batch 23/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:12:02,308 INFO Screened batch 24/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:12:15,589 INFO Screened batch 25/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:12:29,400 INFO Screened batch 26/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:12:44,730 INFO Screened batch 27/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:12:59,545 INFO Screened batch 28/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:13:24,600 INFO Screened batch 29/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:13:39,942 INFO Screened batch 30/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:13:56,255 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:14:13,402 INFO Screened batch 31/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:14:27,361 INFO Screened batch 32/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:14:42,124 INFO Screened batch 33/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:14:58,356 INFO Screened batch 34/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:15:18,804 INFO Screened batch 35/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:15:38,055 INFO Screened batch 36/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:15:53,621 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:16:13,021 INFO Screened batch 37/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:16:29,547 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:16:49,596 INFO Screened batch 38/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:17:03,791 INFO Screened batch 39/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:17:18,838 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 20:17:32,766 INFO Screened batch 40/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:17:47,819 INFO Screened batch 41/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:18:04,407 INFO Screened batch 42/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:18:18,058 INFO Screened batch 43/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:18:33,819 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:18:52,432 INFO Screened batch 44/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:19:11,006 INFO Screened batch 45/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:19:25,347 INFO Screened batch 46/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:19:40,825 INFO Screened batch 47/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:19:54,441 INFO Screened batch 48/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:20:07,377 INFO Screened batch 49/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:20:29,021 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:20:51,297 INFO Screened batch 50/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:21:06,969 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:21:24,583 INFO Screened batch 51/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:21:39,851 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:21:58,572 INFO Screened batch 52/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:22:12,482 INFO Screened batch 53/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:22:26,110 INFO Screened batch 54/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:22:41,147 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 20:22:57,366 INFO Screened batch 55/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:23:11,065 INFO Screened batch 56/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:23:31,571 INFO Screened batch 57/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:23:46,792 INFO Screened batch 58/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:24:01,443 INFO Screened batch 59/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:24:16,239 INFO Screened batch 60/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:24:32,651 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 20:24:49,359 INFO Screened batch 61/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:25:05,837 INFO Screened batch 62/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:25:19,740 INFO Screened batch 63/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:25:34,338 INFO Screened batch 64/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:26:05,096 INFO Screened batch 65/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:26:19,887 INFO Screened batch 66/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:26:32,714 INFO Screened batch 67/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:26:46,078 INFO Screened batch 68/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:27:01,523 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:27:20,077 INFO Screened batch 69/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:27:34,064 INFO Screened batch 70/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:27:50,234 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): Remote end closed connection without response
+2026-12-20 20:28:05,124 INFO Screened batch 71/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:28:29,617 INFO Screened batch 72/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:28:40,980 INFO Screened batch 73/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:29:06,451 INFO Screened batch 74/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:29:22,278 INFO Screened batch 75/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:29:37,785 INFO Screened batch 76/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:29:52,659 INFO Screened batch 77/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:30:08,839 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:30:28,408 INFO Screened batch 78/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:30:35,533 WARNING Retrying API request after connection error (attempt 1/5; wait 1.0s): <urlopen error [Errno 54] Connection reset by peer>
+2026-12-20 20:30:50,041 INFO Screened batch 79/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:31:06,853 WARNING Could not validate response for 20 papers (Model response reached max_tokens before completing. Increase --max-tokens or reduce --batch-size.); retrying as smaller batches of 10 and 10
+2026-12-20 20:31:24,716 INFO Screened batch 80/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:31:39,790 INFO Screened batch 81/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:31:53,477 INFO Screened batch 82/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:32:09,521 INFO Screened batch 83/84: 20 papers; 20 match the outline; keeping up to 4
+2026-12-20 20:32:15,467 INFO Screened batch 84/84: 5 papers; 5 match the outline; keeping up to 4
+2026-12-20 20:32:15,484 INFO Survey-outline screening complete: selected 336 of 1665 papers; output saved to survey-search/skeleton_relevant_papers.csv
+2026-12-20 20:32:15,485 INFO Selected 336 of 1665 papers
+2026-12-20 20:32:15,485 INFO Processing log saved to survey-search/skeleton_relevant_papers.log
