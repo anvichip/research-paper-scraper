@@ -158,3 +158,6 @@ batches are checkpointed and resumed automatically after failures. Use
 `--input`, `--output`, `--model`, `--batch-size`, `--max-per-batch`, or `--log`
 to override defaults. This is a section-mapping aid; review each match against
 the paper itself before citing or including it in the survey.
+
+The current generated output contains 336 papers from 1,665 candidates; this
+count can change if the input, model, or per-batch settings change.
